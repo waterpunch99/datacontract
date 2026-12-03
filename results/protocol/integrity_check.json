@@ -1,0 +1,141 @@
+{
+  "scope": "comparison protocol and profiling renderer integrity",
+  "checked_at_utc": "2026-12-01T07:30:44.620018+00:00",
+  "protocol_id": "OTMC-P2-v1.0",
+  "validator_sha256": "7364e0c9158d79b03e0ece061133b219480c2d337974ab70ed89214f63086d44",
+  "checks": [
+    {
+      "check": "frozen:docs/04_experiment_protocol.md",
+      "passed": true
+    },
+    {
+      "check": "frozen:research/experiment_protocol.json",
+      "passed": true
+    },
+    {
+      "check": "frozen:research/baseline_evidence.json",
+      "passed": true
+    },
+    {
+      "check": "protocol_id",
+      "passed": true
+    },
+    {
+      "check": "original_zip_sha256",
+      "passed": true
+    },
+    {
+      "check": "baseline_source_pin",
+      "passed": true
+    },
+    {
+      "check": "no_period_or_sample_filter",
+      "passed": true
+    },
+    {
+      "check": "four_comparison_paths",
+      "passed": true
+    },
+    {
+      "check": "frozen_scenario_list",
+      "passed": true
+    },
+    {
+      "check": "exact_cent_tolerance",
+      "passed": true
+    },
+    {
+      "check": "required_frozen_files",
+      "passed": true
+    },
+    {
+      "check": "no_experiment_claim_at_registration",
+      "passed": true
+    },
+    {
+      "check": "same_full_table_populations",
+      "passed": true
+    },
+    {
+      "check": "known_baseline:transaction_overview",
+      "passed": true
+    },
+    {
+      "check": "known_baseline:join_causal_exact_keys",
+      "passed": true
+    },
+    {
+      "check": "known_baseline:join_causal_weight_check",
+      "passed": true
+    },
+    {
+      "check": "known_baseline:causal_conflicting_attributes",
+      "passed": true
+    },
+    {
+      "check": "known_baseline:redemption_join_ambiguity",
+      "passed": true
+    },
+    {
+      "check": "unchanged_copy_accepted",
+      "passed": true
+    },
+    {
+      "check": "modified_copy_detected",
+      "passed": true
+    },
+    {
+      "check": "renderer_preserves:README.md",
+      "passed": true
+    },
+    {
+      "check": "renderer_preserves:docs/03_experiment_scope.md",
+      "passed": true
+    },
+    {
+      "check": "renderer_preserves:docs/08_reproducibility.md",
+      "passed": true
+    },
+    {
+      "check": "renderer_preserves:docs/04_experiment_protocol.md",
+      "passed": true
+    },
+    {
+      "check": "renderer_leaves_missing_readme_to_report_renderer",
+      "passed": true
+    },
+    {
+      "check": "renderer_writes_profiling_docs",
+      "passed": true
+    },
+    {
+      "check": "local_links:README.md",
+      "passed": true
+    },
+    {
+      "check": "local_links:DECISIONS.md",
+      "passed": true
+    },
+    {
+      "check": "local_links:docs/02_consumer_requirements.md",
+      "passed": true
+    },
+    {
+      "check": "local_links:docs/03_experiment_scope.md",
+      "passed": true
+    },
+    {
+      "check": "local_links:docs/04_experiment_protocol.md",
+      "passed": true
+    },
+    {
+      "check": "local_links:docs/08_reproducibility.md",
+      "passed": true
+    },
+    {
+      "check": "local_links:docs/09_publication_changes.md",
+      "passed": true
+    }
+  ],
+  "passed": true
+}

@@ -1,0 +1,2 @@
+source_rows,expected_left_join_rows,expected_joined_retailer_cents,unmatched_rows,fanout_source_rows,max_matches
+2595732,2596590,805894122,2031958,858,2

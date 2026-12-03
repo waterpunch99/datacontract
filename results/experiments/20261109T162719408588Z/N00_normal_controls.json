@@ -1,0 +1,14 @@
+{
+  "zero_quantity_rows": 14466,
+  "positive_retail_discount_rows": 36,
+  "multiple_promotion_keys": 615,
+  "different_metric_meanings_allowed": true,
+  "retailer_cents": 805746308,
+  "customer_burden_candidate_cents": 801485154,
+  "display_recorded_cents": 72445460,
+  "counting_policy": "subassertions in one N00 scenario, not independent TN cases",
+  "original_lineage_denominator": 2595732,
+  "rejected_original_lineage_rows": 0,
+  "whole_run_blocked": false,
+  "normal_data_rejection_rate": "0"
+}

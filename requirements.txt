@@ -1,0 +1,3 @@
+# Python standard library only.
+# Validated: CPython 3.14.4, embedded SQLite 3.46.1.
+# Figure export uses system Cairo; see requirements-system.txt.

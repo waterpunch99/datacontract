@@ -1,0 +1,4 @@
+case,truth,covered,valid,detected,classification
+N00,normal,False,True,False,TN
+J01,corrupted,True,True,True,TP
+M01,corrupted,False,True,False,FN

@@ -1,0 +1,2 @@
+rows,baskets,households,products,stores,min_day,max_day,min_week,max_week,retailer_cents,manufacturer_coupon_cents,loyalty_discount_cents,coupon_match_cents,customer_burden_candidate_cents,zero_quantity_rows,negative_quantity_rows,negative_sales_rows,zero_sales_rows,negative_burden_candidate_rows,invalid_hhmm_rows
+2595732,276484,2500,92339,582,1,711,1,102,805746308,-4261154,-139833484,-757581,801485154,14466,0,0,18879,5819,0

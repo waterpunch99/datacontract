@@ -1,0 +1,14 @@
+{
+  "evidence": "OBS; explanatory diagnostic of E1 zero effect, not an additional hypothesis",
+  "run_id": "20261109T162719408588Z",
+  "sql": "sql/e1_diagnostics.sql",
+  "sql_sha256": "eaa00afbd456d634aef7f48a68ac71912900272d94419ca7caec9be207120ec0",
+  "values": {
+    "multiple_relation_transaction_rows": 858,
+    "extra_S1_join_rows": 858,
+    "extra_S1_cents": 147814,
+    "max_qualified_records_per_multiple_key": 1,
+    "multiple_qualified_source_rows": 0,
+    "extra_C3_cents": 0
+  }
+}

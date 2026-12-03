@@ -1,0 +1,20 @@
+{
+  "status": "reviewed",
+  "reviewer": "Direct trace inspection (reviewer identity redacted)",
+  "reviewed_at_utc": "2026-11-09T16:18:23.932828+00:00",
+  "archive_sha256": "5e0a3d72fe8562fe0ab995f70fb58b74359e8ec4bbccd1521e2b137da0558f9a",
+  "protocol_sha256": "0c1b3bbdcf34f56c787a8dbf6b70bbb547b0c8478d767822389f8a666f47b077",
+  "sample_trace_digest": "85747cd75e58630cd4f4b725dcd9da8821b0fe03ef570dc6f69e0f8eab1a4577",
+  "reviewed_samples": 16,
+  "independent_oracle_run_id": "20261109T161345206236Z",
+  "private_review_record_sha256": "9b9e53006a233af585c30296c0316f2c3ddda5f119b0ffc4c47d8d5b2a84e067",
+  "checks": [
+    "all selected original keys/physical lineage",
+    "original decimal text and row-level cent rounding",
+    "unmatched versus display-zero versus nonzero-record existence",
+    "quantity does not multiply line amount",
+    "positive discounts and zero-quantity rows retained",
+    "no actual payment/exposure inference"
+  ],
+  "limitation": "Fixed sample only. No independent human review or external timestamp certification. Original row values were kept private."
+}

@@ -1,0 +1,67 @@
+{
+  "selected_run_id": "20261109T162719408588Z",
+  "run_manifest_sha256": "3bf6c553d9e9def098f8e4b8759f126b6d71778b5ad621aa743a086c8e5ba59d",
+  "source_result_hashes": {
+    "results/experiments/20261109T162719408588Z/E1_A_direct_summary.json": "6c27fbafd65f5ade27c53f12810373d83520b6b5d7bd098f3443d2b077ccb6fd",
+    "results/experiments/20261109T162719408588Z/E1_A_exists_summary.json": "11c425839ade26f504a7c88ffb6af635c9097a92b58a2dfc1ff99be76e38c37d",
+    "results/experiments/20261109T162719408588Z/E1_B_summary.json": "11c425839ade26f504a7c88ffb6af635c9097a92b58a2dfc1ff99be76e38c37d",
+    "results/experiments/20261109T162719408588Z/E1_C_summary.json": "11c425839ade26f504a7c88ffb6af635c9097a92b58a2dfc1ff99be76e38c37d",
+    "results/experiments/20261109T162719408588Z/E1_C_validation.json": "46ab31b45c205588313cbad5c68f630547469d45711f2c68be6f673176058cf9",
+    "results/experiments/20261109T162719408588Z/E1_lineage_audits.json": "347225199f825fdec322b7e63612ee7bf3096183bfb08c92525aaa3e31a482ae",
+    "results/experiments/20261109T162719408588Z/E2_J01_B_summary.json": "0e0489dbd425fc71050da65dca72299413b1d2a156d776b0340f582e5e23e98e",
+    "results/experiments/20261109T162719408588Z/E2_J01_C_summary.json": "47f3501097c5668503bab1960ce64042fbb193c001cfb45dfc8ea97a9de71297",
+    "results/experiments/20261109T162719408588Z/E2_M01_B_summary.json": "f1a2e3e3c60fb4a67d4fe0579ffaf4313df0978979ff5c60f410bbd43c07ef96",
+    "results/experiments/20261109T162719408588Z/E2_M01_C_summary.json": "f1a2e3e3c60fb4a67d4fe0579ffaf4313df0978979ff5c60f410bbd43c07ef96",
+    "results/experiments/20261109T162719408588Z/E2_detection.json": "8174e8661dbe24f96732fff96b14d1d87319dd31ec760e7104fe23027b6d56b2",
+    "results/experiments/20261109T162719408588Z/J01_C_validation.json": "8cbe27cfce818ee9eb25d4db3a8b1b30a1e9a64814b1b62443d7010ec7954507",
+    "results/experiments/20261109T162719408588Z/M01_C_validation.json": "0f235349c859b0e3b57a04a7719fb622c0c360b4825bd11de4399fbec25fa670",
+    "results/experiments/20261109T162719408588Z/M01_source_manifest.json": "4468ed3caa9d15e9412b18973ce53fdaccfe2ca28842e0d561ca10196d2513ed",
+    "results/experiments/20261109T162719408588Z/N00_normal_controls.json": "ba7a7da7bde1db790bc284bd30781d63767158726adeb7a38d6f189e087730a4",
+    "results/experiments/20261109T162719408588Z/oracle_validation.json": "b6e0e4ae580fb2b0490296a59db181b73d6849cccb01e42036310ddd6859a153",
+    "results/experiments/20261109T162719408588Z/run_manifest.json": "3bf6c553d9e9def098f8e4b8759f126b6d71778b5ad621aa743a086c8e5ba59d",
+    "results/experiments/20261109T162719408588Z/status.json": "9b3b7917a6fd3d479a59857123f1d7e86d164ac3d8df8277b820f26763449148",
+    "results/experiments/20261109T162719408588Z/E1_A_direct.csv": "522664acfc772b602664ef1d4b30acbb9073783f4100d498f7fa8a868ddad311",
+    "results/experiments/20261109T162719408588Z/E1_A_exists.csv": "e9a903d0a4131f973f484ba6a2251c9c649de648509002beac018ff7f00412ad",
+    "results/experiments/20261109T162719408588Z/E1_B.csv": "cb3612a85833dbd510b397a5cf0411841017c817ef986f614fec920132a51ec9",
+    "results/experiments/20261109T162719408588Z/E1_C.csv": "d16807f80a0c55e2cb95e7b51d87d4b29f557c9887ccabbe573621204325005c",
+    "results/experiments/20261109T162719408588Z/E2_J01_B.csv": "aa2b666a33b276915a9fd8b8b23ba15812d9251fbcb7addb6fb37202c54aeef0",
+    "results/experiments/20261109T162719408588Z/E2_J01_C.csv": "eac502c324565b1b7d09b9d70968772e9c2c9d186ac3bd6533dfd6c75c6e45ba",
+    "results/experiments/20261109T162719408588Z/E2_M01_B.csv": "b97c92b06771dec443982b084d9e40f07cf78741620683b5cecb85535b25db1c",
+    "results/experiments/20261109T162719408588Z/E2_M01_C.csv": "83b80eaabea1c7604ad59ba527d2945e3d57f8ecd92978db3aa4467da79a3c33",
+    "research/sample_review_attestation.json": "dae8d71cc60c8b3bc0057fc64050601529ffdae2deafbbabd86cbe4d7f358b93"
+  },
+  "analysis_code_hashes": {
+    "scripts/analyze_results.py": "136dc6ba7a36c2e1b780858225aa5163bd4d9e2d97e94e504f7aab0dac5937c4",
+    "scripts/verify_results.py": "92a96be3bce6661477379d6789fbf6b67ab2a8db6d7fb6ca6111f73db6900902",
+    "scripts/phase5_plots.py": "f1507dbd04c801a538c244c2d2246b84a8bae7add10e923b18a296df15a9aba3",
+    "scripts/diagnose_e1.py": "29e939ff9637fc2d3e95a06e40fad923cbe4a506a9e6f1234106bc88dd5c72c9",
+    "sql/phase5_diagnostics.sql": "eaa00afbd456d634aef7f48a68ac71912900272d94419ca7caec9be207120ec0"
+  },
+  "figure_hashes": {
+    "results/phase5/figures/e1_errors.png": "8df047b51bde2b674aa14a917e709547c3bb379c68c750aa9e40790085ed47f9",
+    "results/phase5/figures/e1_errors.svg": "7b3db89104c0c1c18d8cf23abb7662eecc59d6fa4cd621ab3370494b9ab7d1f3",
+    "results/phase5/figures/e1_weekly.png": "f7648c923e9f9e1ca957e4c3b0c7cdf153fc4fa224eb50c1b884ffd63dc11e5d",
+    "results/phase5/figures/e1_weekly.svg": "d64251ee734beb19e9abb46bebee7754eaa6a78c487586e831f8cced6e40ac39",
+    "results/phase5/figures/e2_detection.png": "c3b9d462fb386361e4b77032d61cc080560dc16c827c32abf323df88046b44b9",
+    "results/phase5/figures/e2_detection.svg": "cdb7a0be4de8c05b5a059e9692d3719c82198b63eaaccded2ba4dd025c0a5e84"
+  },
+  "result_hashes": {
+    "results/phase5/e1_group_validation.csv": "34c478aa280705eb82192fd8604e7caece0f9e3443ddf710dd9b3f0fe1e4dcd4",
+    "results/phase5/e1_total_errors.csv": "4918cccb1dc42d7f27090db72d37629ed8a02df13305ff2acfe5bcfe77beb7be",
+    "results/phase5/e2_amounts.csv": "c9247036978944dc8cfe8a77ba68c6f238e2b851038443fb8c0b9ce73c214bcd",
+    "results/phase5/e2_detection.csv": "79a7233ebca7e35c4a16b38e23f8219c33d80348dd76066e9d34ce71166d9261",
+    "results/phase5/weekly_data.csv": "618047103c8fd5b89e3cede9eb992eb96ee6802e34e25de22528d4ba8f6294d9",
+    "results/phase5/summary.json": "8402c26c660a6c9cfe7e5920b5f31e7e5a3503b70c52aa7896e218f744b56439",
+    "results/phase5/validation.json": "118c7f667bb60eeadedc740fb6901f5f0dba5197e1a191d1326248490ba95789",
+    "results/phase5/e1_diagnostics.json": "305dfc597233d60691d69b39733769b1761af4a2a1ad25c7cb3368cb12067887",
+    "results/phase5/analysis_environment.json": "49cdedf3a383c0f6f34aaf03e8fb92921818490c7d50e936aa3778e07ee125d8",
+    "docs/06_results_and_validation.md": "3c0c751bfb249372dc7a279dced7da582adb0358434c677f657d67384a142928"
+  },
+  "environment_config_hashes": {
+    ".python-version": "bb90877c5ee8c4703cfd03421e92ef2a17a10b67ecc822524baeea4c8da3dc9f",
+    "requirements.txt": "7f4db652b575696d99449430409f635a9ec1f3e42e014216381a92b5a6c53068",
+    "requirements-system.txt": "d3d164108dc2c3dbacded55649160730b09c6c71b58a9b7027d7d1ec9322f9e6",
+    "Makefile": "3053edd33bc1a6889ff2c2673160dfd92f91db956fee1190fcf880796e442099"
+  },
+  "external_publication": false
+}

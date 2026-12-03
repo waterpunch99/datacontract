@@ -1,0 +1,544 @@
+{
+  "run_id": "20261109T162719408588Z",
+  "scope": "Post-run mechanical/source-fidelity verification, not hypothesis success test",
+  "checks": [
+    {
+      "check": "frozen:docs/04_experiment_protocol.md",
+      "passed": true
+    },
+    {
+      "check": "frozen:research/experiment_protocol.json",
+      "passed": true
+    },
+    {
+      "check": "frozen:research/baseline_evidence.json",
+      "passed": true
+    },
+    {
+      "check": "canonical_source:archive_sha256",
+      "passed": true,
+      "match": "registered_bytes"
+    },
+    {
+      "check": "canonical_source:model_sha256",
+      "passed": true,
+      "match": "registered_bytes"
+    },
+    {
+      "check": "canonical_source:profile_sha256",
+      "passed": true,
+      "match": "registered_bytes"
+    },
+    {
+      "check": "canonical_source:protocol_sha256",
+      "passed": true,
+      "match": "recorded_publication_revision"
+    },
+    {
+      "check": "executed_code:src/otmc_experiments/__init__.py",
+      "passed": true,
+      "match": "registered_bytes"
+    },
+    {
+      "check": "executed_code:src/otmc_experiments/consumers.py",
+      "passed": true,
+      "match": "recorded_publication_revision"
+    },
+    {
+      "check": "executed_code:src/otmc_experiments/evaluation.py",
+      "passed": true,
+      "match": "recorded_publication_revision"
+    },
+    {
+      "check": "executed_code:src/otmc_experiments/fixtures.py",
+      "passed": true,
+      "match": "recorded_publication_revision"
+    },
+    {
+      "check": "executed_code:src/otmc_experiments/io.py",
+      "passed": true,
+      "match": "recorded_publication_revision"
+    },
+    {
+      "check": "executed_code:src/otmc_experiments/oracles.py",
+      "passed": true,
+      "match": "recorded_publication_revision"
+    },
+    {
+      "check": "executed_code:src/otmc_experiments/preparation.py",
+      "passed": true,
+      "match": "recorded_publication_revision"
+    },
+    {
+      "check": "executed_code:src/otmc_experiments/runtime.py",
+      "passed": true,
+      "match": "recorded_publication_revision"
+    },
+    {
+      "check": "executed_code:src/otmc/__init__.py",
+      "passed": true,
+      "match": "registered_bytes"
+    },
+    {
+      "check": "executed_code:src/otmc/contract.py",
+      "passed": true,
+      "match": "registered_bytes"
+    },
+    {
+      "check": "executed_code:src/otmc/model.py",
+      "passed": true,
+      "match": "recorded_publication_revision"
+    },
+    {
+      "check": "executed_code:src/otmc/validation.py",
+      "passed": true,
+      "match": "recorded_publication_revision"
+    },
+    {
+      "check": "executed_code:sql/experiments/a_direct.sql",
+      "passed": true,
+      "match": "registered_bytes"
+    },
+    {
+      "check": "executed_code:sql/experiments/a_exists.sql",
+      "passed": true,
+      "match": "registered_bytes"
+    },
+    {
+      "check": "executed_code:sql/experiments/b.sql",
+      "passed": true,
+      "match": "registered_bytes"
+    },
+    {
+      "check": "executed_code:sql/experiments/j01.sql",
+      "passed": true,
+      "match": "registered_bytes"
+    },
+    {
+      "check": "executed_code:sql/experiments/j01_setup.sql",
+      "passed": true,
+      "match": "registered_bytes"
+    },
+    {
+      "check": "executed_code:sql/experiments/oracle_o2.sql",
+      "passed": true,
+      "match": "registered_bytes"
+    },
+    {
+      "check": "executed_code:sql/validate_model.sql",
+      "passed": true,
+      "match": "registered_bytes"
+    },
+    {
+      "check": "executed_code:contracts/common-v1.0.0.json",
+      "passed": true,
+      "match": "recorded_publication_revision"
+    },
+    {
+      "check": "executed_code:contracts/experiment-input-v1.0.0.json",
+      "passed": true,
+      "match": "recorded_publication_revision"
+    },
+    {
+      "check": "executed_code:scripts/prepare_experiments.py",
+      "passed": true,
+      "match": "recorded_publication_revision"
+    },
+    {
+      "check": "executed_code:scripts/run_experiments.py",
+      "passed": true,
+      "match": "recorded_publication_revision"
+    },
+    {
+      "check": "B_C_identical_prevalidation_candidate",
+      "passed": true
+    },
+    {
+      "check": "independent_oracles_agreed",
+      "passed": true
+    },
+    {
+      "check": "manual_trace_attestation_binds_actual_ZIP",
+      "passed": true
+    },
+    {
+      "check": "E1_A_direct:cell_population",
+      "passed": true,
+      "cells": 92546
+    },
+    {
+      "check": "E1_A_direct:independent_error_recalculation",
+      "passed": true,
+      "violations": 0
+    },
+    {
+      "check": "E1_A_direct:independent_group_summary",
+      "passed": true,
+      "violations": 0
+    },
+    {
+      "check": "E1_A_direct:week_C3_partition:estimate_cents",
+      "passed": true
+    },
+    {
+      "check": "E1_A_direct:week_S1_partition:estimate_cents",
+      "passed": true
+    },
+    {
+      "check": "E1_A_direct:product_partition:estimate_cents",
+      "passed": true
+    },
+    {
+      "check": "E1_A_direct:week_C3_partition:oracle_cents",
+      "passed": true
+    },
+    {
+      "check": "E1_A_direct:week_S1_partition:oracle_cents",
+      "passed": true
+    },
+    {
+      "check": "E1_A_direct:product_partition:oracle_cents",
+      "passed": true
+    },
+    {
+      "check": "E1_A_exists:cell_population",
+      "passed": true,
+      "cells": 92546
+    },
+    {
+      "check": "E1_A_exists:independent_error_recalculation",
+      "passed": true,
+      "violations": 0
+    },
+    {
+      "check": "E1_A_exists:independent_group_summary",
+      "passed": true,
+      "violations": 0
+    },
+    {
+      "check": "E1_A_exists:week_C3_partition:estimate_cents",
+      "passed": true
+    },
+    {
+      "check": "E1_A_exists:week_S1_partition:estimate_cents",
+      "passed": true
+    },
+    {
+      "check": "E1_A_exists:product_partition:estimate_cents",
+      "passed": true
+    },
+    {
+      "check": "E1_A_exists:week_C3_partition:oracle_cents",
+      "passed": true
+    },
+    {
+      "check": "E1_A_exists:week_S1_partition:oracle_cents",
+      "passed": true
+    },
+    {
+      "check": "E1_A_exists:product_partition:oracle_cents",
+      "passed": true
+    },
+    {
+      "check": "E1_B:cell_population",
+      "passed": true,
+      "cells": 92546
+    },
+    {
+      "check": "E1_B:independent_error_recalculation",
+      "passed": true,
+      "violations": 0
+    },
+    {
+      "check": "E1_B:independent_group_summary",
+      "passed": true,
+      "violations": 0
+    },
+    {
+      "check": "E1_B:week_C3_partition:estimate_cents",
+      "passed": true
+    },
+    {
+      "check": "E1_B:week_S1_partition:estimate_cents",
+      "passed": true
+    },
+    {
+      "check": "E1_B:product_partition:estimate_cents",
+      "passed": true
+    },
+    {
+      "check": "E1_B:week_C3_partition:oracle_cents",
+      "passed": true
+    },
+    {
+      "check": "E1_B:week_S1_partition:oracle_cents",
+      "passed": true
+    },
+    {
+      "check": "E1_B:product_partition:oracle_cents",
+      "passed": true
+    },
+    {
+      "check": "E1_C:cell_population",
+      "passed": true,
+      "cells": 92546
+    },
+    {
+      "check": "E1_C:independent_error_recalculation",
+      "passed": true,
+      "violations": 0
+    },
+    {
+      "check": "E1_C:independent_group_summary",
+      "passed": true,
+      "violations": 0
+    },
+    {
+      "check": "E1_C:week_C3_partition:estimate_cents",
+      "passed": true
+    },
+    {
+      "check": "E1_C:week_S1_partition:estimate_cents",
+      "passed": true
+    },
+    {
+      "check": "E1_C:product_partition:estimate_cents",
+      "passed": true
+    },
+    {
+      "check": "E1_C:week_C3_partition:oracle_cents",
+      "passed": true
+    },
+    {
+      "check": "E1_C:week_S1_partition:oracle_cents",
+      "passed": true
+    },
+    {
+      "check": "E1_C:product_partition:oracle_cents",
+      "passed": true
+    },
+    {
+      "check": "E2_J01_B:cell_population",
+      "passed": true,
+      "cells": 92546
+    },
+    {
+      "check": "E2_J01_B:independent_error_recalculation",
+      "passed": true,
+      "violations": 0
+    },
+    {
+      "check": "E2_J01_B:independent_group_summary",
+      "passed": true,
+      "violations": 0
+    },
+    {
+      "check": "E2_J01_B:week_C3_partition:estimate_cents",
+      "passed": true
+    },
+    {
+      "check": "E2_J01_B:week_S1_partition:estimate_cents",
+      "passed": true
+    },
+    {
+      "check": "E2_J01_B:product_partition:estimate_cents",
+      "passed": true
+    },
+    {
+      "check": "E2_J01_B:week_C3_partition:oracle_cents",
+      "passed": true
+    },
+    {
+      "check": "E2_J01_B:week_S1_partition:oracle_cents",
+      "passed": true
+    },
+    {
+      "check": "E2_J01_B:product_partition:oracle_cents",
+      "passed": true
+    },
+    {
+      "check": "E2_J01_C:cell_population",
+      "passed": true,
+      "cells": 92546
+    },
+    {
+      "check": "E2_J01_C:independent_error_recalculation",
+      "passed": true,
+      "violations": 0
+    },
+    {
+      "check": "E2_J01_C:independent_group_summary",
+      "passed": true,
+      "violations": 0
+    },
+    {
+      "check": "E2_J01_C:week_C3_partition:estimate_cents",
+      "passed": true
+    },
+    {
+      "check": "E2_J01_C:week_S1_partition:estimate_cents",
+      "passed": true
+    },
+    {
+      "check": "E2_J01_C:product_partition:estimate_cents",
+      "passed": true
+    },
+    {
+      "check": "E2_J01_C:week_C3_partition:oracle_cents",
+      "passed": true
+    },
+    {
+      "check": "E2_J01_C:week_S1_partition:oracle_cents",
+      "passed": true
+    },
+    {
+      "check": "E2_J01_C:product_partition:oracle_cents",
+      "passed": true
+    },
+    {
+      "check": "E2_M01_B:cell_population",
+      "passed": true,
+      "cells": 92546
+    },
+    {
+      "check": "E2_M01_B:independent_error_recalculation",
+      "passed": true,
+      "violations": 0
+    },
+    {
+      "check": "E2_M01_B:independent_group_summary",
+      "passed": true,
+      "violations": 0
+    },
+    {
+      "check": "E2_M01_B:week_C3_partition:estimate_cents",
+      "passed": true
+    },
+    {
+      "check": "E2_M01_B:week_S1_partition:estimate_cents",
+      "passed": true
+    },
+    {
+      "check": "E2_M01_B:product_partition:estimate_cents",
+      "passed": true
+    },
+    {
+      "check": "E2_M01_B:week_C3_partition:oracle_cents",
+      "passed": true
+    },
+    {
+      "check": "E2_M01_B:week_S1_partition:oracle_cents",
+      "passed": true
+    },
+    {
+      "check": "E2_M01_B:product_partition:oracle_cents",
+      "passed": true
+    },
+    {
+      "check": "E2_M01_C:cell_population",
+      "passed": true,
+      "cells": 92546
+    },
+    {
+      "check": "E2_M01_C:independent_error_recalculation",
+      "passed": true,
+      "violations": 0
+    },
+    {
+      "check": "E2_M01_C:independent_group_summary",
+      "passed": true,
+      "violations": 0
+    },
+    {
+      "check": "E2_M01_C:week_C3_partition:estimate_cents",
+      "passed": true
+    },
+    {
+      "check": "E2_M01_C:week_S1_partition:estimate_cents",
+      "passed": true
+    },
+    {
+      "check": "E2_M01_C:product_partition:estimate_cents",
+      "passed": true
+    },
+    {
+      "check": "E2_M01_C:week_C3_partition:oracle_cents",
+      "passed": true
+    },
+    {
+      "check": "E2_M01_C:week_S1_partition:oracle_cents",
+      "passed": true
+    },
+    {
+      "check": "E2_M01_C:product_partition:oracle_cents",
+      "passed": true
+    },
+    {
+      "check": "case_classification:N00",
+      "passed": true
+    },
+    {
+      "check": "case_classification:J01",
+      "passed": true
+    },
+    {
+      "check": "case_classification:M01",
+      "passed": true
+    },
+    {
+      "check": "case_matrix_denominator",
+      "passed": true
+    },
+    {
+      "check": "case_positive_denominator",
+      "passed": true
+    },
+    {
+      "check": "gate_reasons:E1",
+      "passed": true
+    },
+    {
+      "check": "gate_reasons:J01",
+      "passed": true
+    },
+    {
+      "check": "gate_reasons:M01",
+      "passed": true
+    },
+    {
+      "check": "J01_real_sample_materialized_equivalence",
+      "passed": true,
+      "source_sample_count": 16
+    },
+    {
+      "check": "M01_model_fingerprint",
+      "passed": true
+    },
+    {
+      "check": "M01_all_CSV_differences_exactly_registered",
+      "passed": true,
+      "source_rows_compared": 36786524,
+      "changed_rows": 256,
+      "unexpected_differences": 0
+    },
+    {
+      "check": "M01_unchanged_full_table:fact_transaction",
+      "passed": true,
+      "different_rows": 0
+    },
+    {
+      "check": "M01_unchanged_full_table:dim_product",
+      "passed": true,
+      "different_rows": 0
+    },
+    {
+      "check": "M01_actual_payload_and_membership_change",
+      "passed": true,
+      "changed_keys": 256,
+      "changed_flag_keys": 256,
+      "affected_transaction_rows": 287
+    }
+  ],
+  "passed": true,
+  "verifier_sha256": "e14d2622265f43d3518fb4981380346c9d13336807f416255252f0db35b06625"
+}

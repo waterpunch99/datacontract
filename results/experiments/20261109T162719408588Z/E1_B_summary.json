@@ -1,0 +1,74 @@
+[
+  {
+    "consumer": "product",
+    "metric": "P1",
+    "grain": "PRODUCT_ID",
+    "oracle_group_denominator": 92339,
+    "mismatched_or_missing_reference_groups": 0,
+    "extra_candidate_groups": 0,
+    "blocked_reference_groups": 0,
+    "reference_mismatch_rate": "0",
+    "sum_absolute_error_cents": 0,
+    "all_error_events": 0
+  },
+  {
+    "consumer": "promotion",
+    "metric": "C3",
+    "grain": "WEEK_NO",
+    "oracle_group_denominator": 102,
+    "mismatched_or_missing_reference_groups": 0,
+    "extra_candidate_groups": 0,
+    "blocked_reference_groups": 0,
+    "reference_mismatch_rate": "0",
+    "sum_absolute_error_cents": 0,
+    "all_error_events": 0
+  },
+  {
+    "consumer": "promotion",
+    "metric": "C3",
+    "grain": "all",
+    "oracle_group_denominator": 1,
+    "mismatched_or_missing_reference_groups": 0,
+    "extra_candidate_groups": 0,
+    "blocked_reference_groups": 0,
+    "reference_mismatch_rate": "0",
+    "sum_absolute_error_cents": 0,
+    "all_error_events": 0
+  },
+  {
+    "consumer": "promotion",
+    "metric": "S1",
+    "grain": "all",
+    "oracle_group_denominator": 1,
+    "mismatched_or_missing_reference_groups": 0,
+    "extra_candidate_groups": 0,
+    "blocked_reference_groups": 0,
+    "reference_mismatch_rate": "0",
+    "sum_absolute_error_cents": 0,
+    "all_error_events": 0
+  },
+  {
+    "consumer": "sales",
+    "metric": "S1",
+    "grain": "WEEK_NO",
+    "oracle_group_denominator": 102,
+    "mismatched_or_missing_reference_groups": 0,
+    "extra_candidate_groups": 0,
+    "blocked_reference_groups": 0,
+    "reference_mismatch_rate": "0",
+    "sum_absolute_error_cents": 0,
+    "all_error_events": 0
+  },
+  {
+    "consumer": "sales",
+    "metric": "S1",
+    "grain": "all",
+    "oracle_group_denominator": 1,
+    "mismatched_or_missing_reference_groups": 0,
+    "extra_candidate_groups": 0,
+    "blocked_reference_groups": 0,
+    "reference_mismatch_rate": "0",
+    "sum_absolute_error_cents": 0,
+    "all_error_events": 0
+  }
+]

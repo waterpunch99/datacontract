@@ -1,0 +1,54 @@
+{
+  "rows": [
+    {
+      "case": "N00",
+      "truth": "normal",
+      "covered": false,
+      "valid": true,
+      "detected": false,
+      "classification": "TN"
+    },
+    {
+      "case": "J01",
+      "truth": "corrupted",
+      "covered": true,
+      "valid": true,
+      "detected": true,
+      "classification": "TP"
+    },
+    {
+      "case": "M01",
+      "truth": "corrupted",
+      "covered": false,
+      "valid": true,
+      "detected": false,
+      "classification": "FN"
+    }
+  ],
+  "broad_counts": {
+    "TP": 1,
+    "FN": 1,
+    "FP": 0,
+    "TN": 1,
+    "NA": 0
+  },
+  "positive_denominator": 2,
+  "negative_denominator": 1,
+  "covered_positive_denominator": 1,
+  "unit": "scenario; not expanded rows or normal-control subassertions",
+  "artifact_references": {
+    "N00": [
+      "E1_B.csv",
+      "E1_C.csv",
+      "N00_normal_controls.json"
+    ],
+    "J01": [
+      "E2_J01_B.csv",
+      "E2_J01_C.csv"
+    ],
+    "M01": [
+      "E2_M01_B.csv",
+      "E2_M01_C.csv"
+    ]
+  }
+}

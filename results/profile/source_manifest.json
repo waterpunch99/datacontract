@@ -1,0 +1,143 @@
+{
+  "archive": "dunnhumby_The-Complete-Journey.zip",
+  "sha256": "5e0a3d72fe8562fe0ab995f70fb58b74359e8ec4bbccd1521e2b137da0558f9a",
+  "bytes": 134716463,
+  "crc_test": "all members passed",
+  "members": [
+    {
+      "path": "dunnhumby_The-Complete-Journey/dunnhumby - The Complete Journey User Guide.pdf",
+      "basename": "dunnhumby - The Complete Journey User Guide.pdf",
+      "bytes": 970346,
+      "zip_timestamp": [
+        2023,
+        8,
+        4,
+        15,
+        16,
+        56
+      ],
+      "crc32": "0b826ea5",
+      "sha256": "5a8f89ac4fce70dc69d083f03dadf33e9c5ba3c995de7bf2830b18dcef3ac61f"
+    },
+    {
+      "path": "dunnhumby_The-Complete-Journey/dunnhumby_The-Complete-Journey CSV/campaign_desc.csv",
+      "basename": "campaign_desc.csv",
+      "bytes": 540,
+      "zip_timestamp": [
+        2023,
+        5,
+        24,
+        11,
+        9,
+        42
+      ],
+      "crc32": "dd66b8b0",
+      "sha256": "632535c6bcdd97b5681e84c2c0652ddc4eaca8a0f899a3bb37dae8dbdc089684"
+    },
+    {
+      "path": "dunnhumby_The-Complete-Journey/dunnhumby_The-Complete-Journey CSV/campaign_table.csv",
+      "basename": "campaign_table.csv",
+      "bytes": 95874,
+      "zip_timestamp": [
+        2023,
+        5,
+        24,
+        11,
+        9,
+        42
+      ],
+      "crc32": "a169bd8f",
+      "sha256": "a716f88953c9ddf8847e191d862e8d022afd19cf7419f52cbe6dde950a121f21"
+    },
+    {
+      "path": "dunnhumby_The-Complete-Journey/dunnhumby_The-Complete-Journey CSV/causal_data.csv",
+      "basename": "causal_data.csv",
+      "bytes": 695858427,
+      "zip_timestamp": [
+        2023,
+        5,
+        24,
+        11,
+        9,
+        42
+      ],
+      "crc32": "7349b2e9",
+      "sha256": "60ed7021fefc209c0caf36fcf95d1e93693775acfdac01fc9ee38273da88937a"
+    },
+    {
+      "path": "dunnhumby_The-Complete-Journey/dunnhumby_The-Complete-Journey CSV/coupon.csv",
+      "basename": "coupon.csv",
+      "bytes": 2822804,
+      "zip_timestamp": [
+        2023,
+        5,
+        24,
+        11,
+        9,
+        38
+      ],
+      "crc32": "70af5649",
+      "sha256": "718f4d466df8a54bbff45f340e0b601049721b0715503394a601bac3093c727d"
+    },
+    {
+      "path": "dunnhumby_The-Complete-Journey/dunnhumby_The-Complete-Journey CSV/coupon_redempt.csv",
+      "basename": "coupon_redempt.csv",
+      "bytes": 54108,
+      "zip_timestamp": [
+        2023,
+        5,
+        24,
+        11,
+        9,
+        38
+      ],
+      "crc32": "04d36e8f",
+      "sha256": "70a98f3bfb28be0dd850f19c8d806d2a23e44014546651367b21538db6fba1f8"
+    },
+    {
+      "path": "dunnhumby_The-Complete-Journey/dunnhumby_The-Complete-Journey CSV/hh_demographic.csv",
+      "basename": "hh_demographic.csv",
+      "bytes": 43233,
+      "zip_timestamp": [
+        2023,
+        5,
+        28,
+        12,
+        25,
+        30
+      ],
+      "crc32": "a893de99",
+      "sha256": "3764c70d5e38b5da1206ab6d60788236d2b2e31ae3168f6382ed5880a0101123"
+    },
+    {
+      "path": "dunnhumby_The-Complete-Journey/dunnhumby_The-Complete-Journey CSV/product.csv",
+      "basename": "product.csv",
+      "bytes": 6429896,
+      "zip_timestamp": [
+        2023,
+        5,
+        24,
+        11,
+        9,
+        42
+      ],
+      "crc32": "2da7c543",
+      "sha256": "7ecbcec41e0f1e5a51b43a359965cc50dc5586a2b900a378b64032750fedc949"
+    },
+    {
+      "path": "dunnhumby_The-Complete-Journey/dunnhumby_The-Complete-Journey CSV/transaction_data.csv",
+      "basename": "transaction_data.csv",
+      "bytes": 141742346,
+      "zip_timestamp": [
+        2023,
+        5,
+        24,
+        11,
+        9,
+        38
+      ],
+      "crc32": "56b1ba0d",
+      "sha256": "3a685c0729cef664d634486189f774518b84f53cde7cbf701a5963238692b476"
+    }
+  ]
+}

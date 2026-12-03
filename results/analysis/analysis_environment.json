@@ -1,0 +1,10 @@
+{
+  "backend": "Cairo SVG/image surfaces through Python ctypes",
+  "library": "libcairo.so.2",
+  "version": "1.18.4",
+  "font": "DejaVu Sans",
+  "python": "3.14.4 (main, Aug 20 2026, 10:41:58) [GCC 15.2.0]",
+  "sqlite": "3.46.1",
+  "platform": "Linux-6.18.54.1-microsoft-standard-WSL2-x86_64-with-glibc2.43",
+  "numeric_rule": "integer cents/Decimal; floating coordinates only in the plotting backend"
+}

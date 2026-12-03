@@ -1,0 +1,336 @@
+{
+  "run_id": "20261109T162719408588Z",
+  "scope": "final artifact hashes, local links, output populations and saved validation checks; not hypothesis tests",
+  "checker_sha256": "a8e1e2039fd3a132909a24d3a3051e6f5f61467b596a702b64d262f2d09c8dc7",
+  "checks": [
+    {
+      "check": "source_result_hashes:results/experiments/20261109T162719408588Z/E1_A_direct_summary.json",
+      "passed": true,
+      "match": "registered_bytes"
+    },
+    {
+      "check": "source_result_hashes:results/experiments/20261109T162719408588Z/E1_A_exists_summary.json",
+      "passed": true,
+      "match": "registered_bytes"
+    },
+    {
+      "check": "source_result_hashes:results/experiments/20261109T162719408588Z/E1_B_summary.json",
+      "passed": true,
+      "match": "registered_bytes"
+    },
+    {
+      "check": "source_result_hashes:results/experiments/20261109T162719408588Z/E1_C_summary.json",
+      "passed": true,
+      "match": "registered_bytes"
+    },
+    {
+      "check": "source_result_hashes:results/experiments/20261109T162719408588Z/E1_C_validation.json",
+      "passed": true,
+      "match": "registered_bytes"
+    },
+    {
+      "check": "source_result_hashes:results/experiments/20261109T162719408588Z/E1_lineage_audits.json",
+      "passed": true,
+      "match": "registered_bytes"
+    },
+    {
+      "check": "source_result_hashes:results/experiments/20261109T162719408588Z/E2_J01_B_summary.json",
+      "passed": true,
+      "match": "registered_bytes"
+    },
+    {
+      "check": "source_result_hashes:results/experiments/20261109T162719408588Z/E2_J01_C_summary.json",
+      "passed": true,
+      "match": "registered_bytes"
+    },
+    {
+      "check": "source_result_hashes:results/experiments/20261109T162719408588Z/E2_M01_B_summary.json",
+      "passed": true,
+      "match": "registered_bytes"
+    },
+    {
+      "check": "source_result_hashes:results/experiments/20261109T162719408588Z/E2_M01_C_summary.json",
+      "passed": true,
+      "match": "registered_bytes"
+    },
+    {
+      "check": "source_result_hashes:results/experiments/20261109T162719408588Z/E2_detection.json",
+      "passed": true,
+      "match": "registered_bytes"
+    },
+    {
+      "check": "source_result_hashes:results/experiments/20261109T162719408588Z/J01_C_validation.json",
+      "passed": true,
+      "match": "registered_bytes"
+    },
+    {
+      "check": "source_result_hashes:results/experiments/20261109T162719408588Z/M01_C_validation.json",
+      "passed": true,
+      "match": "registered_bytes"
+    },
+    {
+      "check": "source_result_hashes:results/experiments/20261109T162719408588Z/M01_source_manifest.json",
+      "passed": true,
+      "match": "registered_bytes"
+    },
+    {
+      "check": "source_result_hashes:results/experiments/20261109T162719408588Z/N00_normal_controls.json",
+      "passed": true,
+      "match": "registered_bytes"
+    },
+    {
+      "check": "source_result_hashes:results/experiments/20261109T162719408588Z/oracle_validation.json",
+      "passed": true,
+      "match": "registered_bytes"
+    },
+    {
+      "check": "source_result_hashes:results/experiments/20261109T162719408588Z/run_manifest.json",
+      "passed": true,
+      "match": "registered_bytes"
+    },
+    {
+      "check": "source_result_hashes:results/experiments/20261109T162719408588Z/status.json",
+      "passed": true,
+      "match": "recorded_publication_revision"
+    },
+    {
+      "check": "source_result_hashes:results/experiments/20261109T162719408588Z/E1_A_direct.csv",
+      "passed": true,
+      "match": "registered_bytes"
+    },
+    {
+      "check": "source_result_hashes:results/experiments/20261109T162719408588Z/E1_A_exists.csv",
+      "passed": true,
+      "match": "registered_bytes"
+    },
+    {
+      "check": "source_result_hashes:results/experiments/20261109T162719408588Z/E1_B.csv",
+      "passed": true,
+      "match": "registered_bytes"
+    },
+    {
+      "check": "source_result_hashes:results/experiments/20261109T162719408588Z/E1_C.csv",
+      "passed": true,
+      "match": "registered_bytes"
+    },
+    {
+      "check": "source_result_hashes:results/experiments/20261109T162719408588Z/E2_J01_B.csv",
+      "passed": true,
+      "match": "registered_bytes"
+    },
+    {
+      "check": "source_result_hashes:results/experiments/20261109T162719408588Z/E2_J01_C.csv",
+      "passed": true,
+      "match": "registered_bytes"
+    },
+    {
+      "check": "source_result_hashes:results/experiments/20261109T162719408588Z/E2_M01_B.csv",
+      "passed": true,
+      "match": "registered_bytes"
+    },
+    {
+      "check": "source_result_hashes:results/experiments/20261109T162719408588Z/E2_M01_C.csv",
+      "passed": true,
+      "match": "registered_bytes"
+    },
+    {
+      "check": "source_result_hashes:research/sample_review_attestation.json",
+      "passed": true,
+      "match": "registered_bytes"
+    },
+    {
+      "check": "analysis_code_hashes:scripts/analyze_results.py",
+      "passed": true,
+      "match": "recorded_publication_revision"
+    },
+    {
+      "check": "analysis_code_hashes:scripts/verify_results.py",
+      "passed": true,
+      "match": "recorded_publication_revision"
+    },
+    {
+      "check": "analysis_code_hashes:scripts/analysis_plots.py",
+      "passed": true,
+      "match": "registered_bytes"
+    },
+    {
+      "check": "analysis_code_hashes:scripts/diagnose_e1.py",
+      "passed": true,
+      "match": "recorded_publication_revision"
+    },
+    {
+      "check": "analysis_code_hashes:sql/e1_diagnostics.sql",
+      "passed": true,
+      "match": "registered_bytes"
+    },
+    {
+      "check": "figure_hashes:results/analysis/figures/e1_errors.png",
+      "passed": true,
+      "match": "registered_bytes"
+    },
+    {
+      "check": "figure_hashes:results/analysis/figures/e1_errors.svg",
+      "passed": true,
+      "match": "registered_bytes"
+    },
+    {
+      "check": "figure_hashes:results/analysis/figures/e1_weekly.png",
+      "passed": true,
+      "match": "registered_bytes"
+    },
+    {
+      "check": "figure_hashes:results/analysis/figures/e1_weekly.svg",
+      "passed": true,
+      "match": "registered_bytes"
+    },
+    {
+      "check": "figure_hashes:results/analysis/figures/e2_detection.png",
+      "passed": true,
+      "match": "registered_bytes"
+    },
+    {
+      "check": "figure_hashes:results/analysis/figures/e2_detection.svg",
+      "passed": true,
+      "match": "registered_bytes"
+    },
+    {
+      "check": "result_hashes:results/analysis/e1_group_validation.csv",
+      "passed": true,
+      "match": "registered_bytes"
+    },
+    {
+      "check": "result_hashes:results/analysis/e1_total_errors.csv",
+      "passed": true,
+      "match": "registered_bytes"
+    },
+    {
+      "check": "result_hashes:results/analysis/e2_amounts.csv",
+      "passed": true,
+      "match": "registered_bytes"
+    },
+    {
+      "check": "result_hashes:results/analysis/e2_detection.csv",
+      "passed": true,
+      "match": "registered_bytes"
+    },
+    {
+      "check": "result_hashes:results/analysis/weekly_data.csv",
+      "passed": true,
+      "match": "registered_bytes"
+    },
+    {
+      "check": "result_hashes:results/analysis/summary.json",
+      "passed": true,
+      "match": "registered_bytes"
+    },
+    {
+      "check": "result_hashes:results/analysis/validation.json",
+      "passed": true,
+      "match": "recorded_publication_revision"
+    },
+    {
+      "check": "result_hashes:results/analysis/e1_diagnostics.json",
+      "passed": true,
+      "match": "recorded_publication_revision"
+    },
+    {
+      "check": "result_hashes:results/analysis/analysis_environment.json",
+      "passed": true,
+      "match": "registered_bytes"
+    },
+    {
+      "check": "result_hashes:docs/06_results_and_validation.md",
+      "passed": true,
+      "match": "recorded_publication_revision"
+    },
+    {
+      "check": "environment_config_hashes:.python-version",
+      "passed": true,
+      "match": "registered_bytes"
+    },
+    {
+      "check": "environment_config_hashes:requirements.txt",
+      "passed": true,
+      "match": "recorded_publication_revision"
+    },
+    {
+      "check": "environment_config_hashes:requirements-system.txt",
+      "passed": true,
+      "match": "recorded_publication_revision"
+    },
+    {
+      "check": "environment_config_hashes:Makefile",
+      "passed": true,
+      "match": "recorded_publication_revision"
+    },
+    {
+      "check": "frozen:docs/04_experiment_protocol.md",
+      "passed": true
+    },
+    {
+      "check": "frozen:research/experiment_protocol.json",
+      "passed": true
+    },
+    {
+      "check": "frozen:research/baseline_evidence.json",
+      "passed": true
+    },
+    {
+      "check": "local_links:README.md",
+      "passed": true,
+      "missing": []
+    },
+    {
+      "check": "local_links:docs/08_reproducibility.md",
+      "passed": true,
+      "missing": []
+    },
+    {
+      "check": "local_links:DECISIONS.md",
+      "passed": true,
+      "missing": []
+    },
+    {
+      "check": "local_links:docs/06_results_and_validation.md",
+      "passed": true,
+      "missing": []
+    },
+    {
+      "check": "local_links:data/README.md",
+      "passed": true,
+      "missing": []
+    },
+    {
+      "check": "expected_analysis_populations",
+      "passed": true,
+      "row_counts": {
+        "e1_total_errors.csv": 8,
+        "e1_group_validation.csv": 24,
+        "weekly_data.csv": 102,
+        "e2_amounts.csv": 8,
+        "e2_detection.csv": 3
+      }
+    },
+    {
+      "check": "passing_validation:results/analysis/analysis_tests.json",
+      "passed": true
+    },
+    {
+      "check": "passing_validation:results/implementation/unit_tests.json",
+      "passed": true
+    },
+    {
+      "check": "passing_validation:results/model/unit_tests.json",
+      "passed": true
+    },
+    {
+      "check": "passing_validation:results/protocol/integrity_check.json",
+      "passed": true
+    },
+    {
+      "check": "passing_validation:results/analysis/validation.json",
+      "passed": true
+    }
+  ],
+  "passed": true
+}

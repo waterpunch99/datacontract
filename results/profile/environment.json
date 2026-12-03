@@ -1,0 +1,9 @@
+{
+  "python": "3.14.4 (main, Aug 20 2026, 10:41:58) [GCC 15.2.0]",
+  "sqlite": "3.46.1",
+  "platform": "Linux-6.18.54.1-microsoft-standard-WSL2-x86_64-with-glibc2.43",
+  "prepare_seconds": 190.18,
+  "scope": "entire archive, no date/household/row filter",
+  "money": "Original decimal text retained. Diagnostic *_cents: ROUND_HALF_EVEN per row; residuals reported. Not a validated payment metric.",
+  "null_policy": "empty numeric -> NULL; empty text preserved; no sentinel inference"
+}

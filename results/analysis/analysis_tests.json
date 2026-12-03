@@ -1,0 +1,8 @@
+{
+  "scope": "publication software fixtures only, not E1/E2 detection evidence",
+  "executed_at_utc": "2026-11-09T16:42:08.871720+00:00",
+  "tests_run": 3,
+  "failures": 0,
+  "errors": 0,
+  "passed": true
+}

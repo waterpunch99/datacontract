@@ -1,0 +1,448 @@
+{
+  "stage": "Phase 3 common model validation; not E1/E2 or A/B/C results",
+  "contract_id": "OTMC-common",
+  "contract_version": "1.0.0",
+  "archive_sha256": "5e0a3d72fe8562fe0ab995f70fb58b74359e8ec4bbccd1521e2b137da0558f9a",
+  "tables": {
+    "fact_transaction": 2595732,
+    "dim_product": 92353,
+    "promotion_record": 36786524,
+    "promotion_key": 2370784
+  },
+  "checks": [
+    {
+      "rule": "schema:fact_transaction",
+      "failures": 0,
+      "severity": "block",
+      "passed": true,
+      "evidence": [
+        "ASM"
+      ]
+    },
+    {
+      "rule": "types_nulls:fact_transaction",
+      "failures": 0,
+      "severity": "block",
+      "passed": true,
+      "evidence": [
+        "ASM"
+      ]
+    },
+    {
+      "rule": "schema:dim_product",
+      "failures": 0,
+      "severity": "block",
+      "passed": true,
+      "evidence": [
+        "ASM"
+      ]
+    },
+    {
+      "rule": "types_nulls:dim_product",
+      "failures": 0,
+      "severity": "block",
+      "passed": true,
+      "evidence": [
+        "ASM"
+      ]
+    },
+    {
+      "rule": "schema:promotion_record",
+      "failures": 0,
+      "severity": "block",
+      "passed": true,
+      "evidence": [
+        "ASM"
+      ]
+    },
+    {
+      "rule": "types_nulls:promotion_record",
+      "failures": 0,
+      "severity": "block",
+      "passed": true,
+      "evidence": [
+        "ASM"
+      ]
+    },
+    {
+      "rule": "schema:promotion_key",
+      "failures": 0,
+      "severity": "block",
+      "passed": true,
+      "evidence": [
+        "ASM"
+      ]
+    },
+    {
+      "rule": "types_nulls:promotion_key",
+      "failures": 0,
+      "severity": "block",
+      "passed": true,
+      "evidence": [
+        "ASM"
+      ]
+    },
+    {
+      "rule": "foreign_keys",
+      "failures": 0,
+      "severity": "block",
+      "passed": true,
+      "evidence": [
+        "DOC",
+        "ASM"
+      ]
+    },
+    {
+      "rule": "source_registry_count",
+      "failures": 0,
+      "severity": "block",
+      "passed": true,
+      "evidence": [
+        "ASM"
+      ]
+    },
+    {
+      "rule": "source_binding:fact_transaction",
+      "failures": 0,
+      "severity": "block",
+      "passed": true,
+      "evidence": [
+        "OBS",
+        "ASM"
+      ]
+    },
+    {
+      "rule": "source_count:fact_transaction",
+      "failures": 0,
+      "severity": "block",
+      "passed": true,
+      "evidence": [
+        "OBS",
+        "ASM"
+      ]
+    },
+    {
+      "rule": "lineage_range:fact_transaction",
+      "failures": 0,
+      "severity": "block",
+      "passed": true,
+      "evidence": [
+        "OBS",
+        "ASM"
+      ]
+    },
+    {
+      "rule": "source_binding:dim_product",
+      "failures": 0,
+      "severity": "block",
+      "passed": true,
+      "evidence": [
+        "OBS",
+        "ASM"
+      ]
+    },
+    {
+      "rule": "source_count:dim_product",
+      "failures": 0,
+      "severity": "block",
+      "passed": true,
+      "evidence": [
+        "OBS",
+        "ASM"
+      ]
+    },
+    {
+      "rule": "lineage_range:dim_product",
+      "failures": 0,
+      "severity": "block",
+      "passed": true,
+      "evidence": [
+        "OBS",
+        "ASM"
+      ]
+    },
+    {
+      "rule": "source_binding:promotion_record",
+      "failures": 0,
+      "severity": "block",
+      "passed": true,
+      "evidence": [
+        "OBS",
+        "ASM"
+      ]
+    },
+    {
+      "rule": "source_count:promotion_record",
+      "failures": 0,
+      "severity": "block",
+      "passed": true,
+      "evidence": [
+        "OBS",
+        "ASM"
+      ]
+    },
+    {
+      "rule": "lineage_range:promotion_record",
+      "failures": 0,
+      "severity": "block",
+      "passed": true,
+      "evidence": [
+        "OBS",
+        "ASM"
+      ]
+    },
+    {
+      "rule": "observed_basket_product_key",
+      "failures": 0,
+      "severity": "block",
+      "passed": true,
+      "evidence": [
+        "OBS",
+        "ASM"
+      ],
+      "seconds": 0.401
+    },
+    {
+      "rule": "observed_basket_context",
+      "failures": 0,
+      "severity": "block",
+      "passed": true,
+      "evidence": [
+        "OBS",
+        "ASM"
+      ],
+      "seconds": 1.685
+    },
+    {
+      "rule": "money_conversion",
+      "failures": 0,
+      "severity": "block",
+      "passed": true,
+      "evidence": [
+        "ASM"
+      ],
+      "seconds": 15.266
+    },
+    {
+      "rule": "promotion_domains",
+      "failures": 0,
+      "severity": "block",
+      "passed": true,
+      "evidence": [
+        "DOC",
+        "ASM"
+      ],
+      "seconds": 7.399
+    },
+    {
+      "rule": "summary_coverage",
+      "failures": 0,
+      "severity": "block",
+      "passed": true,
+      "evidence": [
+        "ASM"
+      ],
+      "seconds": 0.749
+    },
+    {
+      "rule": "summary_no_extra_keys",
+      "failures": 0,
+      "severity": "block",
+      "passed": true,
+      "evidence": [
+        "ASM"
+      ],
+      "seconds": 0.666
+    },
+    {
+      "rule": "summary_consistency",
+      "failures": 0,
+      "severity": "block",
+      "passed": true,
+      "evidence": [
+        "ASM"
+      ],
+      "seconds": 3.696
+    },
+    {
+      "rule": "joined_lineage_multiplicity",
+      "failures": 0,
+      "severity": "block",
+      "passed": true,
+      "evidence": [
+        "ASM"
+      ],
+      "seconds": 2.695
+    },
+    {
+      "rule": "joined_lineage_missing",
+      "failures": 0,
+      "severity": "block",
+      "passed": true,
+      "evidence": [
+        "ASM"
+      ],
+      "seconds": 0.982
+    },
+    {
+      "rule": "joined_lineage_extra",
+      "failures": 0,
+      "severity": "block",
+      "passed": true,
+      "evidence": [
+        "ASM"
+      ],
+      "seconds": 2.9
+    },
+    {
+      "rule": "joined_money_conservation",
+      "failures": 0,
+      "severity": "block",
+      "passed": true,
+      "evidence": [
+        "ASM"
+      ],
+      "seconds": 3.888
+    },
+    {
+      "rule": "time_format",
+      "failures": 0,
+      "severity": "block",
+      "passed": true,
+      "evidence": [
+        "INF",
+        "ASM"
+      ],
+      "seconds": 0.172
+    },
+    {
+      "rule": "observed_day_week_alignment",
+      "failures": 0,
+      "severity": "warn",
+      "passed": true,
+      "evidence": [
+        "OBS"
+      ],
+      "seconds": 0.179
+    },
+    {
+      "rule": "nonpositive_ids",
+      "failures": 0,
+      "severity": "warn",
+      "passed": true,
+      "evidence": [
+        "OBS"
+      ],
+      "seconds": 0.199
+    },
+    {
+      "rule": "negative_quantity",
+      "failures": 0,
+      "severity": "warn",
+      "passed": true,
+      "evidence": [
+        "OBS"
+      ],
+      "seconds": 0.108
+    },
+    {
+      "rule": "canonical_money:SALES_VALUE_CENTS",
+      "failures": 0,
+      "severity": "block",
+      "passed": true,
+      "evidence": [
+        "OBS",
+        "ASM"
+      ]
+    },
+    {
+      "rule": "canonical_money:RETAIL_DISC_CENTS",
+      "failures": 0,
+      "severity": "block",
+      "passed": true,
+      "evidence": [
+        "OBS",
+        "ASM"
+      ]
+    },
+    {
+      "rule": "canonical_money:COUPON_DISC_CENTS",
+      "failures": 0,
+      "severity": "block",
+      "passed": true,
+      "evidence": [
+        "OBS",
+        "ASM"
+      ]
+    },
+    {
+      "rule": "canonical_money:COUPON_MATCH_DISC_CENTS",
+      "failures": 0,
+      "severity": "block",
+      "passed": true,
+      "evidence": [
+        "OBS",
+        "ASM"
+      ]
+    },
+    {
+      "rule": "metadata:contract_sha256",
+      "failures": 0,
+      "severity": "block",
+      "passed": true,
+      "evidence": [
+        "ASM"
+      ]
+    },
+    {
+      "rule": "metadata:contract_version",
+      "failures": 0,
+      "severity": "block",
+      "passed": true,
+      "evidence": [
+        "ASM"
+      ]
+    },
+    {
+      "rule": "metadata:protocol_sha256",
+      "failures": 0,
+      "severity": "block",
+      "passed": true,
+      "evidence": [
+        "ASM"
+      ]
+    },
+    {
+      "rule": "metadata:archive_sha256",
+      "failures": 0,
+      "severity": "block",
+      "passed": true,
+      "evidence": [
+        "ASM"
+      ]
+    },
+    {
+      "rule": "sqlite_quick_check",
+      "failures": 0,
+      "severity": "block",
+      "passed": true,
+      "evidence": [
+        "ASM"
+      ]
+    }
+  ],
+  "passed": true,
+  "code_hashes": {
+    "contracts/common-v1.0.0.json": "6e4ea5e677b3ab825dcef926b1d7032ede7ba22086fd105e186a7d4ca2f536f0",
+    "src/otmc/__init__.py": "8d16f62f834479f84b5d5f311735c4c2acf99995eca257f50237a37074d46cfd",
+    "src/otmc/contract.py": "214de42a49170d7db121935724733c9036c5ecb52ed8c29d2b885b8a5f2cd37a",
+    "src/otmc/model.py": "9508c58fcf819c4507be30a9b554cff87a33e224cb74f41afff248f7999bcbcf",
+    "src/otmc/validation.py": "cdc4588786771b3482962a1e4289a567008175158d4f5cf7b2694d8632132f29",
+    "sql/model_schema.sql": "a0152c0787b0ec51e0471711778f939fbebaa809d52a991b04df49cbf7184718",
+    "sql/build_model.sql": "44cea65da8f9e10d15b9edcf7fc2bde1e11a0f259578f692ca03ccf6cea111e1",
+    "sql/validate_model.sql": "7b98820c292e0905ab4f41fb9723a200c9f0ea2c3d2c6ca896765870d6d96a9e"
+  },
+  "seconds": 437.235,
+  "model_bytes": 2208915456,
+  "model_sha256": "40ba827e0f1e37da5a24099852e353e8fe8532f0d80fcba3fdacb50650ff908f"
+}

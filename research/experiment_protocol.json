@@ -1,0 +1,84 @@
+{
+  "protocol_id": "OTMC-P2-v1.0",
+  "evidence": "ASM",
+  "scope": "locally registered comparison specification for E1 and E2",
+  "input": {
+    "archive": "data/raw/dunnhumby_The-Complete-Journey.zip",
+    "sha256": "5e0a3d72fe8562fe0ab995f70fb58b74359e8ec4bbccd1521e2b137da0558f9a",
+    "scope": "all transaction and causal rows from the pinned ZIP",
+    "date_filter": null,
+    "household_filter": null,
+    "row_filter": null,
+    "calendar_conversion": false,
+    "baseline": "research/baseline_evidence.json"
+  },
+  "money": {
+    "meaning": "retailer receipts in source dollars; ISO currency code unspecified",
+    "primary_unit": "integer cent",
+    "rule": "ROUND_HALF_EVEN each original Decimal to 0.01 before aggregation",
+    "decimal_precision": 50,
+    "absolute_tolerance_cents": 0,
+    "secondary": "exact original Decimal sums and row-rounding residuals",
+    "missing_or_nonfinite": "stop affected run; no silent exclusion or imputation"
+  },
+  "relation": {
+    "keys": ["PRODUCT_ID", "STORE_ID", "WEEK_NO"],
+    "display_domain": ["0", "1", "2", "3", "4", "5", "6", "7", "9", "A"],
+    "display_recorded": "at least one matching original record has valid display code other than 0",
+    "unmatched": "unknown; report separately from matched-zero-only",
+    "multiple_attributes": "retain variants; existential record interpretation, no actual exposure claim",
+    "missing_or_unknown_code": "stop affected run; report exception instead of inferring absence"
+  },
+  "primary_outputs": [
+    {"consumer": "sales", "metric": "S1", "grain": "all"},
+    {"consumer": "sales", "metric": "S1", "grain": "WEEK_NO"},
+    {"consumer": "promotion", "metric": "S1", "grain": "all"},
+    {"consumer": "promotion", "metric": "C3", "grain": "all"},
+    {"consumer": "promotion", "metric": "C3", "grain": "WEEK_NO"},
+    {"consumer": "product", "metric": "P1", "grain": "PRODUCT_ID"}
+  ],
+  "group_universe": "original observed weeks/products; emit zero C3 for empty qualified membership with coverage counts",
+  "variants": [
+    {"id": "A_direct", "sales": "raw transaction aggregate, no causal join", "product": "raw transaction plus validated N:1 product lookup", "promotion": "raw LEFT JOIN causal on all three keys, then S1 and C3"},
+    {"id": "A_exists", "sales": "same as A_direct", "product": "same as A_direct", "promotion": "independent raw EXISTS membership, then aggregate each transaction once"},
+    {"id": "B", "rule": "shared transaction fact and relation membership; same metrics and filters"},
+    {"id": "C", "rule": "identical B computations plus pre-publication validation; no automatic correction"}
+  ],
+  "hypotheses": [
+    {"id": "H1", "experiment": "E1", "claim": "B/C preserve original fact and match both oracles; any improvement is conditional on A_direct fanout; safe A_exists may tie", "failure": "any B/C primary mismatch, any lost/duplicated lineage, or failure of A_exists equivalence; zero A error is reported without inventing improvement"},
+    {"id": "H2", "experiment": "E2", "claim": "C can block covered join-grain violations; valid-schema attribute reassignment may remain undetected", "failure": "J01 not blocked or N00 rejected; M01 detected is reported and falsifies the specified blind-spot prediction"}
+  ],
+  "oracles": [
+    {"id": "O1", "input": "direct ZIP CSV members", "implementation": "independent Python Decimal quantize plus original-key membership map, not shared model helpers"},
+    {"id": "O2", "input": "verified raw profiling staging", "implementation": "separate SQL unjoined/EXISTS aggregates and key-multiplicity weighted audit; no B/C tables"}
+  ],
+  "samples": {
+    "rank": "ascending SHA256 of UTF-8 sample-v1|transaction_member_sha256|physical_line_number; tie by line number",
+    "per_stratum": 3,
+    "strata": ["causal_matches_gt_1", "causal_matches_eq_1", "causal_matches_eq_0", "quantity_eq_0", "raw_retail_disc_gt_0", "any_money_noncent"],
+    "overlap": "deduplicate selected lineage, retain all stratum labels; fewer eligible rows means take all",
+    "privacy": "row-level traces in results/private only"
+  },
+  "e2_cases": [
+    {"id": "N00", "evidence": "OBS+ASM", "truth": "normal", "run": "original full input with all legitimate exceptions and different metric IDs", "expected": "pass"},
+    {"id": "J01", "evidence": "SYN", "truth": "corrupted", "coverage": "covered", "change": "omit STORE_ID only in the promotion consumer join to the shared key-level relation; all source files unchanged", "expected": "block before publication; multiplicity-weighted audit can avoid materializing fanout"},
+    {"id": "M01", "evidence": "SYN", "truth": "corrupted", "coverage": "outside declared invariants", "change": "swap display+mailer payloads between deterministic pairs of original causal keys with exactly one raw row and at least one transaction; positive-display paired with zero-display", "seed": 20261109, "max_pairs": 128, "selection": "sort each display stratum by SHA256 UTF-8 M01|20261109|PRODUCT_ID|STORE_ID|WEEK_NO, tie by numeric key; zip first min(128, positive_count, zero_count) pairs", "expected": "may pass despite known changed assignment; no aggregate impact guaranteed", "storage": "private source overlay on copied causal input; canonical ZIP never modified", "version_policy": "base ZIP pin unchanged; explicitly labeled SYN overlay manifest/digest authorized in experimental B and C before execution; no other validation relaxation"}
+  ],
+  "e2_reporting": {
+    "unit": "scenario, not expanded rows or subassertions",
+    "broad_truth": "J01 and M01 positive, N00 negative; report TP FN FP TN and exact denominators",
+    "covered_subset": "J01 only; report separately, never hide M01 from broad table",
+    "invalid_injection": "keep case as invalid/NA, no resampling or replacement after reading amounts",
+    "clean_rejection": "rejected original lineage rows / all original lineage rows; whole-run block also reported",
+    "blocked_amount": "null, not zero; accuracy before validation and publication status separately"
+  },
+  "normal_controls": ["multiple original causal variants", "zero quantity", "positive raw RETAIL_DISC", "S1 versus derived customer-burden meaning", "C3 subset versus full S1"],
+  "analysis": {
+    "amount_error": "estimate minus oracle, absolute error and absolute relative error; zero oracle means relative NA",
+    "group_mismatch": "mismatched cells / fixed oracle cell universe, stratified by consumer metric and grain",
+    "lineage": "missing and duplicated original fact lineage, not only row count or total sum",
+    "statistical_scope": "deterministic full pinned snapshot; no p-values, population extrapolation or operational loss estimates",
+    "result_policy": "retain zero effects, oracle disagreement, failures, unexpected detections and unchanged safe A",
+    "implementation_gate": "agree O1/O2 and trace samples before treating estimates as final; no model output is an oracle"
+  }
+}

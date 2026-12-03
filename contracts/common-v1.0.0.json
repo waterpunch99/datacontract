@@ -1,0 +1,815 @@
+{
+  "contract_id": "OTMC-common",
+  "version": "1.0.0",
+  "protocol_id": "OTMC-P2-v1.0",
+  "evidence": "ASM",
+  "canonical_archive_sha256": "5e0a3d72fe8562fe0ab995f70fb58b74359e8ec4bbccd1521e2b137da0558f9a",
+  "source_mode": "canonical model accepts the pinned input; registered SYN overlays use the separate experiment-input contract",
+  "money_policy": {
+    "meaning": "retailer receipts in source dollars; ISO currency code unspecified",
+    "primary_unit": "integer cent",
+    "rule": "ROUND_HALF_EVEN each original Decimal to 0.01 before aggregation",
+    "decimal_precision": 50,
+    "absolute_tolerance_cents": 0,
+    "secondary": "exact original Decimal sums and row-rounding residuals",
+    "missing_or_nonfinite": "stop affected run; no silent exclusion or imputation"
+  },
+  "display_domain": [
+    "0",
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "9",
+    "A"
+  ],
+  "mailer_domain": [
+    "0",
+    "A",
+    "C",
+    "D",
+    "F",
+    "H",
+    "J",
+    "L",
+    "P",
+    "X",
+    "Z"
+  ],
+  "tables": {
+    "fact_transaction": {
+      "grain": "원천 영수증 상품 구매 행",
+      "evidence": [
+        "DOC",
+        "OBS",
+        "ASM"
+      ],
+      "raw_columns": [
+        "household_key",
+        "BASKET_ID",
+        "DAY",
+        "PRODUCT_ID",
+        "QUANTITY",
+        "SALES_VALUE",
+        "STORE_ID",
+        "RETAIL_DISC",
+        "TRANS_TIME",
+        "WEEK_NO",
+        "COUPON_DISC",
+        "COUPON_MATCH_DISC"
+      ],
+      "fields": {
+        "SOURCE_FILE_ID": {
+          "type": "INTEGER",
+          "nullable": false,
+          "meaning": "source_file 식별자",
+          "evidence": [
+            "ASM"
+          ],
+          "unit": "code_or_identifier",
+          "additivity": "not_applicable"
+        },
+        "SOURCE_LINE": {
+          "type": "INTEGER",
+          "nullable": false,
+          "meaning": "헤더 포함 CSV 물리 행 번호",
+          "evidence": [
+            "OBS",
+            "ASM"
+          ],
+          "unit": "code_or_identifier",
+          "additivity": "not_applicable"
+        },
+        "household_key": {
+          "type": "INTEGER",
+          "nullable": false,
+          "meaning": "가구 식별자; 개인/결제 식별자와 구분",
+          "evidence": [
+            "DOC",
+            "ASM"
+          ],
+          "unit": "code_or_identifier",
+          "additivity": "not_applicable",
+          "source": "D2 pp.3,5,6; docs/00_sources.md"
+        },
+        "BASKET_ID": {
+          "type": "INTEGER",
+          "nullable": false,
+          "meaning": "구매 기회 식별자",
+          "evidence": [
+            "DOC",
+            "ASM"
+          ],
+          "unit": "code_or_identifier",
+          "additivity": "not_applicable",
+          "source": "D2 pp.3,5,6; docs/00_sources.md"
+        },
+        "DAY": {
+          "type": "INTEGER",
+          "nullable": false,
+          "meaning": "원본 상대 거래 일; 달력 기준일 미명시",
+          "evidence": [
+            "DOC",
+            "ASM"
+          ],
+          "unit": "code_or_identifier",
+          "additivity": "not_applicable",
+          "source": "D2 pp.3,5,6; docs/00_sources.md"
+        },
+        "PRODUCT_ID": {
+          "type": "INTEGER",
+          "nullable": false,
+          "meaning": "원본 상품 식별자",
+          "evidence": [
+            "DOC",
+            "ASM"
+          ],
+          "unit": "code_or_identifier",
+          "additivity": "not_applicable",
+          "source": "D2 pp.3,5,6; docs/00_sources.md"
+        },
+        "QUANTITY": {
+          "type": "INTEGER",
+          "nullable": false,
+          "meaning": "품목별 원시 수량; 품목 간 개수 합산/환산 금지",
+          "evidence": [
+            "DOC",
+            "ASM"
+          ],
+          "unit": "raw_product_specific_quantity",
+          "additivity": "not_applicable",
+          "source": "D2 pp.3,5,6; docs/00_sources.md"
+        },
+        "SALES_VALUE": {
+          "type": "TEXT",
+          "nullable": false,
+          "meaning": "소매업체 수취액; 고객 결제 승인액과 구분",
+          "evidence": [
+            "DOC",
+            "ASM"
+          ],
+          "unit": "source_dollar_text",
+          "additivity": "disjoint original transaction rows only",
+          "source": "D2 pp.3,5,6; docs/00_sources.md",
+          "sign": "retain original sign; no universal discount sign constraint"
+        },
+        "STORE_ID": {
+          "type": "INTEGER",
+          "nullable": false,
+          "meaning": "원본 매장 식별자",
+          "evidence": [
+            "DOC",
+            "ASM"
+          ],
+          "unit": "code_or_identifier",
+          "additivity": "not_applicable",
+          "source": "D2 pp.3,5,6; docs/00_sources.md"
+        },
+        "RETAIL_DISC": {
+          "type": "TEXT",
+          "nullable": false,
+          "meaning": "충성도 카드 할인 성분; 양수도 관측됨",
+          "evidence": [
+            "DOC",
+            "ASM"
+          ],
+          "unit": "source_dollar_text",
+          "additivity": "disjoint original transaction rows only",
+          "source": "D2 pp.3,5,6; docs/00_sources.md",
+          "sign": "retain original sign; no universal discount sign constraint"
+        },
+        "TRANS_TIME": {
+          "type": "INTEGER",
+          "nullable": false,
+          "meaning": "HHmm 해석의 정수 시각; 원래 앞자리 영 표기는 ZIP에서 보존",
+          "evidence": [
+            "DOC",
+            "ASM"
+          ],
+          "unit": "code_or_identifier",
+          "additivity": "not_applicable",
+          "source": "D2 pp.3,5,6; docs/00_sources.md"
+        },
+        "WEEK_NO": {
+          "type": "INTEGER",
+          "nullable": false,
+          "meaning": "원본 주차; 다른 시스템 주차로 치환 금지",
+          "evidence": [
+            "DOC",
+            "ASM"
+          ],
+          "unit": "code_or_identifier",
+          "additivity": "not_applicable",
+          "source": "D2 pp.3,5,6; docs/00_sources.md"
+        },
+        "COUPON_DISC": {
+          "type": "TEXT",
+          "nullable": false,
+          "meaning": "제조사 쿠폰 할인 성분; 제조사 환급 관련",
+          "evidence": [
+            "DOC",
+            "ASM"
+          ],
+          "unit": "source_dollar_text",
+          "additivity": "disjoint original transaction rows only",
+          "source": "D2 pp.3,5,6; docs/00_sources.md",
+          "sign": "retain original sign; no universal discount sign constraint"
+        },
+        "COUPON_MATCH_DISC": {
+          "type": "TEXT",
+          "nullable": false,
+          "meaning": "소매업체의 제조사 쿠폰 매칭 할인 성분",
+          "evidence": [
+            "DOC",
+            "ASM"
+          ],
+          "unit": "source_dollar_text",
+          "additivity": "disjoint original transaction rows only",
+          "source": "D2 pp.3,5,6; docs/00_sources.md",
+          "sign": "retain original sign; no universal discount sign constraint"
+        },
+        "SALES_VALUE_CENTS": {
+          "type": "INTEGER",
+          "nullable": false,
+          "meaning": "SALES_VALUE 행별 HALF_EVEN 센트",
+          "evidence": [
+            "ASM"
+          ],
+          "unit": "cent",
+          "additivity": "same meaning and disjoint original transaction rows"
+        },
+        "RETAIL_DISC_CENTS": {
+          "type": "INTEGER",
+          "nullable": false,
+          "meaning": "RETAIL_DISC 행별 HALF_EVEN 센트",
+          "evidence": [
+            "ASM"
+          ],
+          "unit": "cent",
+          "additivity": "same meaning and disjoint original transaction rows"
+        },
+        "COUPON_DISC_CENTS": {
+          "type": "INTEGER",
+          "nullable": false,
+          "meaning": "COUPON_DISC 행별 HALF_EVEN 센트",
+          "evidence": [
+            "ASM"
+          ],
+          "unit": "cent",
+          "additivity": "same meaning and disjoint original transaction rows"
+        },
+        "COUPON_MATCH_DISC_CENTS": {
+          "type": "INTEGER",
+          "nullable": false,
+          "meaning": "COUPON_MATCH_DISC 행별 HALF_EVEN 센트",
+          "evidence": [
+            "ASM"
+          ],
+          "unit": "cent",
+          "additivity": "same meaning and disjoint original transaction rows"
+        }
+      },
+      "source_file_id": 1,
+      "source_member": "transaction_data.csv",
+      "primary_key": [
+        "SOURCE_FILE_ID",
+        "SOURCE_LINE"
+      ]
+    },
+    "dim_product": {
+      "grain": "상품별 속성",
+      "evidence": [
+        "DOC",
+        "OBS",
+        "ASM"
+      ],
+      "raw_columns": [
+        "PRODUCT_ID",
+        "MANUFACTURER",
+        "DEPARTMENT",
+        "BRAND",
+        "COMMODITY_DESC",
+        "SUB_COMMODITY_DESC",
+        "CURR_SIZE_OF_PRODUCT"
+      ],
+      "fields": {
+        "SOURCE_FILE_ID": {
+          "type": "INTEGER",
+          "nullable": false,
+          "meaning": "source_file 식별자",
+          "evidence": [
+            "ASM"
+          ],
+          "unit": "code_or_identifier",
+          "additivity": "not_applicable"
+        },
+        "SOURCE_LINE": {
+          "type": "INTEGER",
+          "nullable": false,
+          "meaning": "헤더 포함 CSV 물리 행 번호",
+          "evidence": [
+            "OBS",
+            "ASM"
+          ],
+          "unit": "code_or_identifier",
+          "additivity": "not_applicable"
+        },
+        "PRODUCT_ID": {
+          "type": "INTEGER",
+          "nullable": false,
+          "meaning": "원본 상품 식별자",
+          "evidence": [
+            "DOC",
+            "ASM"
+          ],
+          "unit": "code_or_identifier",
+          "additivity": "not_applicable",
+          "source": "D2 pp.3,5,6; docs/00_sources.md"
+        },
+        "MANUFACTURER": {
+          "type": "INTEGER",
+          "nullable": false,
+          "meaning": "동일 제조사 연결 코드",
+          "evidence": [
+            "DOC",
+            "ASM"
+          ],
+          "unit": "code_or_identifier",
+          "additivity": "not_applicable",
+          "source": "D2 pp.3,5,6; docs/00_sources.md"
+        },
+        "DEPARTMENT": {
+          "type": "TEXT",
+          "nullable": false,
+          "meaning": "상품 상위 분류; 공백 보존",
+          "evidence": [
+            "DOC",
+            "ASM"
+          ],
+          "unit": "code_or_identifier",
+          "additivity": "not_applicable",
+          "source": "D2 pp.3,5,6; docs/00_sources.md"
+        },
+        "BRAND": {
+          "type": "TEXT",
+          "nullable": false,
+          "meaning": "National/Private 구분; 개별 브랜드 ID와 구분",
+          "evidence": [
+            "DOC",
+            "ASM"
+          ],
+          "unit": "code_or_identifier",
+          "additivity": "not_applicable",
+          "source": "D2 pp.3,5,6; docs/00_sources.md"
+        },
+        "COMMODITY_DESC": {
+          "type": "TEXT",
+          "nullable": false,
+          "meaning": "상품 중간 분류; 공백 보존",
+          "evidence": [
+            "DOC",
+            "ASM"
+          ],
+          "unit": "code_or_identifier",
+          "additivity": "not_applicable",
+          "source": "D2 pp.3,5,6; docs/00_sources.md"
+        },
+        "SUB_COMMODITY_DESC": {
+          "type": "TEXT",
+          "nullable": false,
+          "meaning": "상품 하위 분류; 공백 보존",
+          "evidence": [
+            "DOC",
+            "ASM"
+          ],
+          "unit": "code_or_identifier",
+          "additivity": "not_applicable",
+          "source": "D2 pp.3,5,6; docs/00_sources.md"
+        },
+        "CURR_SIZE_OF_PRODUCT": {
+          "type": "TEXT",
+          "nullable": false,
+          "meaning": "포장 크기 문자열; 범용 수량 환산 계수로 사용하지 않음",
+          "evidence": [
+            "DOC",
+            "ASM"
+          ],
+          "unit": "code_or_identifier",
+          "additivity": "not_applicable",
+          "source": "D2 pp.3,5,6; docs/00_sources.md"
+        }
+      },
+      "source_file_id": 2,
+      "source_member": "product.csv",
+      "primary_key": [
+        "PRODUCT_ID"
+      ]
+    },
+    "promotion_record": {
+      "grain": "원본 상품·매장·주·진열·광고 관측 행",
+      "evidence": [
+        "DOC",
+        "OBS",
+        "ASM"
+      ],
+      "raw_columns": [
+        "PRODUCT_ID",
+        "STORE_ID",
+        "WEEK_NO",
+        "display",
+        "mailer"
+      ],
+      "fields": {
+        "SOURCE_FILE_ID": {
+          "type": "INTEGER",
+          "nullable": false,
+          "meaning": "source_file 식별자",
+          "evidence": [
+            "ASM"
+          ],
+          "unit": "code_or_identifier",
+          "additivity": "not_applicable"
+        },
+        "SOURCE_LINE": {
+          "type": "INTEGER",
+          "nullable": false,
+          "meaning": "헤더 포함 CSV 물리 행 번호",
+          "evidence": [
+            "OBS",
+            "ASM"
+          ],
+          "unit": "code_or_identifier",
+          "additivity": "not_applicable"
+        },
+        "PRODUCT_ID": {
+          "type": "INTEGER",
+          "nullable": false,
+          "meaning": "원본 상품 식별자",
+          "evidence": [
+            "DOC",
+            "ASM"
+          ],
+          "unit": "code_or_identifier",
+          "additivity": "not_applicable",
+          "source": "D2 pp.3,5,6; docs/00_sources.md"
+        },
+        "STORE_ID": {
+          "type": "INTEGER",
+          "nullable": false,
+          "meaning": "원본 매장 식별자",
+          "evidence": [
+            "DOC",
+            "ASM"
+          ],
+          "unit": "code_or_identifier",
+          "additivity": "not_applicable",
+          "source": "D2 pp.3,5,6; docs/00_sources.md"
+        },
+        "WEEK_NO": {
+          "type": "INTEGER",
+          "nullable": false,
+          "meaning": "원본 주차; 다른 시스템 주차로 치환 금지",
+          "evidence": [
+            "DOC",
+            "ASM"
+          ],
+          "unit": "code_or_identifier",
+          "additivity": "not_applicable",
+          "source": "D2 pp.3,5,6; docs/00_sources.md"
+        },
+        "display": {
+          "type": "TEXT",
+          "nullable": false,
+          "meaning": "가이드 p.6 진열 위치 코드",
+          "evidence": [
+            "DOC",
+            "ASM"
+          ],
+          "unit": "code_or_identifier",
+          "additivity": "not_applicable",
+          "source": "D2 pp.3,5,6; docs/00_sources.md"
+        },
+        "mailer": {
+          "type": "TEXT",
+          "nullable": false,
+          "meaning": "가이드 p.6 주간 우편 광고 코드",
+          "evidence": [
+            "DOC",
+            "ASM"
+          ],
+          "unit": "code_or_identifier",
+          "additivity": "not_applicable",
+          "source": "D2 pp.3,5,6; docs/00_sources.md"
+        }
+      },
+      "source_file_id": 3,
+      "source_member": "causal_data.csv",
+      "primary_key": [
+        "SOURCE_FILE_ID",
+        "SOURCE_LINE"
+      ]
+    },
+    "promotion_key": {
+      "grain": "전체 거래의 상품·매장·주 키마다 한 행; 미매칭 포함",
+      "evidence": [
+        "ASM"
+      ],
+      "primary_key": [
+        "PRODUCT_ID",
+        "STORE_ID",
+        "WEEK_NO"
+      ],
+      "fields": {
+        "PRODUCT_ID": {
+          "type": "INTEGER",
+          "nullable": false,
+          "meaning": "원본 상품 식별자",
+          "evidence": [
+            "ASM"
+          ],
+          "unit": "code_or_identifier",
+          "additivity": "not_applicable"
+        },
+        "STORE_ID": {
+          "type": "INTEGER",
+          "nullable": false,
+          "meaning": "원본 매장 식별자",
+          "evidence": [
+            "ASM"
+          ],
+          "unit": "code_or_identifier",
+          "additivity": "not_applicable"
+        },
+        "WEEK_NO": {
+          "type": "INTEGER",
+          "nullable": false,
+          "meaning": "원본 주차; 다른 시스템 주차로 치환 금지",
+          "evidence": [
+            "ASM"
+          ],
+          "unit": "code_or_identifier",
+          "additivity": "not_applicable"
+        },
+        "record_count": {
+          "type": "INTEGER",
+          "nullable": false,
+          "meaning": "해당 키의 원본 프로모션 행 수; 영이면 미매칭",
+          "evidence": [
+            "ASM"
+          ],
+          "unit": "count",
+          "additivity": "not_applicable"
+        },
+        "display_variant_count": {
+          "type": "INTEGER",
+          "nullable": false,
+          "meaning": "원본 display 코드 종류 수",
+          "evidence": [
+            "ASM"
+          ],
+          "unit": "count",
+          "additivity": "not_applicable"
+        },
+        "mailer_variant_count": {
+          "type": "INTEGER",
+          "nullable": false,
+          "meaning": "원본 mailer 코드 종류 수",
+          "evidence": [
+            "ASM"
+          ],
+          "unit": "count",
+          "additivity": "not_applicable"
+        },
+        "has_display": {
+          "type": "INTEGER",
+          "nullable": true,
+          "meaning": "비영 진열 코드 기록 존재=1, 모두 영=0, 미매칭=NULL",
+          "evidence": [
+            "ASM"
+          ],
+          "unit": "nullable_boolean",
+          "additivity": "not_applicable"
+        }
+      }
+    }
+  },
+  "metadata_tables": {
+    "source_file": "멤버 해시·행 수·경로",
+    "model_metadata": "빌드·계약·프로토콜·코드 해시"
+  },
+  "relationships": [
+    {
+      "from": "fact_transaction.PRODUCT_ID",
+      "to": "dim_product.PRODUCT_ID",
+      "cardinality": "N:1",
+      "policy": "block missing; no deletion",
+      "evidence": [
+        "DOC",
+        "ASM"
+      ]
+    },
+    {
+      "from": "promotion_record.PRODUCT_ID",
+      "to": "dim_product.PRODUCT_ID",
+      "cardinality": "N:1",
+      "policy": "block missing",
+      "evidence": [
+        "DOC",
+        "ASM"
+      ]
+    },
+    {
+      "from": "fact_transaction.(PRODUCT_ID,STORE_ID,WEEK_NO)",
+      "to": "promotion_key.(PRODUCT_ID,STORE_ID,WEEK_NO)",
+      "cardinality": "N:1",
+      "policy": "full key coverage; record_count=0 is unknown",
+      "evidence": [
+        "ASM"
+      ]
+    },
+    {
+      "from": "promotion_key.(PRODUCT_ID,STORE_ID,WEEK_NO)",
+      "to": "promotion_record.(PRODUCT_ID,STORE_ID,WEEK_NO)",
+      "cardinality": "1:0..N",
+      "policy": "raw key not unique; retain variants",
+      "evidence": [
+        "OBS",
+        "ASM"
+      ]
+    }
+  ],
+  "sql_rules": {
+    "observed_basket_product_key": {
+      "severity": "block",
+      "evidence": [
+        "OBS",
+        "ASM"
+      ],
+      "meaning": "고정판 후보 키 검사; 미래 일반 PK 아님"
+    },
+    "observed_basket_context": {
+      "severity": "block",
+      "evidence": [
+        "OBS",
+        "ASM"
+      ],
+      "meaning": "고정판 장바구니 문맥 일치"
+    },
+    "money_conversion": {
+      "severity": "block",
+      "evidence": [
+        "ASM"
+      ],
+      "meaning": "원문 Decimal과 센트 일치"
+    },
+    "promotion_domains": {
+      "severity": "block",
+      "evidence": [
+        "DOC",
+        "ASM"
+      ],
+      "meaning": "가이드 p.6 코드, 미지/Null 중지"
+    },
+    "summary_coverage": {
+      "severity": "block",
+      "evidence": [
+        "ASM"
+      ],
+      "meaning": "모든 거래 키 포함"
+    },
+    "summary_no_extra_keys": {
+      "severity": "block",
+      "evidence": [
+        "ASM"
+      ],
+      "meaning": "전체 거래 키와 같은 요약 범위"
+    },
+    "summary_consistency": {
+      "severity": "block",
+      "evidence": [
+        "ASM"
+      ],
+      "meaning": "원본 관계와 행/코드 수·존재 판정 일치"
+    },
+    "joined_lineage_multiplicity": {
+      "severity": "block",
+      "evidence": [
+        "ASM"
+      ],
+      "meaning": "조회 결과 계보당 정확히 한 행"
+    },
+    "joined_lineage_missing": {
+      "severity": "block",
+      "evidence": [
+        "ASM"
+      ],
+      "meaning": "누락 계보 없음"
+    },
+    "joined_lineage_extra": {
+      "severity": "block",
+      "evidence": [
+        "ASM"
+      ],
+      "meaning": "새 계보 없음"
+    },
+    "joined_money_conservation": {
+      "severity": "block",
+      "evidence": [
+        "ASM"
+      ],
+      "meaning": "속성 조회가 수취액 보존"
+    },
+    "time_format": {
+      "severity": "block",
+      "evidence": [
+        "INF",
+        "ASM"
+      ],
+      "meaning": "선택한 HHmm 해석 형식"
+    },
+    "observed_day_week_alignment": {
+      "severity": "warn",
+      "evidence": [
+        "OBS"
+      ],
+      "meaning": "고정판 주차 정렬; 타 시스템 강요 금지"
+    },
+    "nonpositive_ids": {
+      "severity": "warn",
+      "evidence": [
+        "OBS"
+      ],
+      "meaning": "관측 범위 신호; 자동 삭제 금지"
+    },
+    "negative_quantity": {
+      "severity": "warn",
+      "evidence": [
+        "OBS"
+      ],
+      "meaning": "반환/취소로 임의 해석 금지"
+    }
+  },
+  "metric_contracts": {
+    "S1": {
+      "family": "retailer_all",
+      "grains": [
+        "all",
+        "WEEK_NO"
+      ],
+      "definition": "SUM(SALES_VALUE_CENTS), full original fact"
+    },
+    "P1": {
+      "family": "retailer_all",
+      "grains": [
+        "PRODUCT_ID"
+      ],
+      "definition": "same measure partitioned by PRODUCT_ID"
+    },
+    "C3": {
+      "family": "retailer_display",
+      "grains": [
+        "all",
+        "WEEK_NO"
+      ],
+      "definition": "SUM(SALES_VALUE_CENTS) where has_display=1; original lineage once"
+    },
+    "CUSTOMER_BURDEN_CANDIDATE": {
+      "family": "customer_burden_candidate",
+      "grains": [
+        "all"
+      ],
+      "definition": "SUM(SALES_VALUE_CENTS+COUPON_DISC_CENTS); meaning control, not actual payment"
+    }
+  },
+  "metric_policy": {
+    "same_family_scope": "totals equal within family and scope; no cross-family equality",
+    "null_amount": "blocked/unknown is not zero; not a valid final numeric result",
+    "group_universe": "original observed keys; consumer outputs are validated against the observed group universe"
+  },
+  "exception_policy": {
+    "block": "stop candidate/run; retain last valid artifact, private rejection details",
+    "warn": "retain and count, no automatic repair",
+    "allowed": [
+      "zero QUANTITY",
+      "positive RETAIL_DISC",
+      "whitespace categories",
+      "multiple raw variants",
+      "different metric families"
+    ]
+  },
+  "compatibility": {
+    "versioning": "major: required name/type/grain/meaning change; minor: reviewed nullable optional addition; patch: no meaning change",
+    "extra_columns": "only nullable optional additions may pass structural checks",
+    "source_change": "any archive hash change stops canonical build and requires source/profile review",
+    "scenarios": "policy only; schema-change experiments excluded"
+  },
+  "blind_spots": [
+    "internally consistent wrong attribute assignment",
+    "undefined business semantics",
+    "true exposure/causal effect",
+    "actual payment/coupon-to-product truth"
+  ]
+}

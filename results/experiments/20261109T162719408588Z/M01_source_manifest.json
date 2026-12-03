@@ -1,0 +1,10 @@
+{
+  "scenario": "M01",
+  "evidence": "SYN",
+  "changed_rows": 256,
+  "base_model_sha256": "40ba827e0f1e37da5a24099852e353e8fe8532f0d80fcba3fdacb50650ff908f",
+  "overlay_sha256": "2b59274524f6d7ce3fd86f754341a0df36cc785ff9bd9da3d78e9415335dd8b0",
+  "changed_csv_sha256": "880450634c3b7c254ef1f8e9031751eff596ce086474739a1f1128da0a680bc4",
+  "model_sha256": "abb2a4731f73d4412f581efeb47a6fa6a245db7923973c4d32673a1ce082be2b",
+  "expected_source_change": "only causal member path/hash; all common checks active"
+}

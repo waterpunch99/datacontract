@@ -1,0 +1,33 @@
+{
+  "kind": "implementation/query-plan failure, not original data quality",
+  "observed_plan": [
+    [
+      3,
+      0,
+      0,
+      "SCAN transaction_data USING COVERING INDEX idx_transaction_data_BASKET_ID_PRODUCT_ID"
+    ],
+    [
+      6,
+      0,
+      0,
+      "CORRELATED SCALAR SUBQUERY 1"
+    ],
+    [
+      13,
+      6,
+      0,
+      "SCAN t"
+    ],
+    [
+      20,
+      6,
+      0,
+      "SEARCH k USING INDEX idx_audit_causal (PRODUCT_ID=? AND STORE_ID=? AND WEEK_NO=?) LEFT-JOIN"
+    ]
+  ],
+  "query": "SELECT count(*) FROM fact_transaction t WHERE NOT EXISTS (SELECT 1 FROM raw_ledger c WHERE c.SOURCE_FILE_ID=t.SOURCE_FILE_ID AND c.SOURCE_LINE=t.SOURCE_LINE AND c.copies>0)",
+  "diagnosis": "correlated full scan over computed source_row+1 alias",
+  "change_policy": "indexed temporary lineage representation only; same metric, period, filter, cases and seed",
+  "interrupted_at_utc": "2026-11-09T16:24:59.847816+00:00"
+}

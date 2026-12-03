@@ -1,0 +1,529 @@
+{
+  "scope": "Phase 1 profiling verification, not contract/experiment effectiveness testing",
+  "checks": [
+    {
+      "check": "original_archive_sha256",
+      "actual": "5e0a3d72fe8562fe0ab995f70fb58b74359e8ec4bbccd1521e2b137da0558f9a",
+      "expected": "5e0a3d72fe8562fe0ab995f70fb58b74359e8ec4bbccd1521e2b137da0558f9a",
+      "passed": true
+    },
+    {
+      "check": "dunnhumby - The Complete Journey User Guide.pdf:member_digest",
+      "actual": "5a8f89ac4fce70dc69d083f03dadf33e9c5ba3c995de7bf2830b18dcef3ac61f",
+      "expected": "5a8f89ac4fce70dc69d083f03dadf33e9c5ba3c995de7bf2830b18dcef3ac61f",
+      "passed": true
+    },
+    {
+      "check": "campaign_desc.csv:member_digest",
+      "actual": "632535c6bcdd97b5681e84c2c0652ddc4eaca8a0f899a3bb37dae8dbdc089684",
+      "expected": "632535c6bcdd97b5681e84c2c0652ddc4eaca8a0f899a3bb37dae8dbdc089684",
+      "passed": true
+    },
+    {
+      "check": "campaign_desc:headers",
+      "actual": [
+        "DESCRIPTION",
+        "CAMPAIGN",
+        "START_DAY",
+        "END_DAY"
+      ],
+      "expected": [
+        "DESCRIPTION",
+        "CAMPAIGN",
+        "START_DAY",
+        "END_DAY"
+      ],
+      "passed": true
+    },
+    {
+      "check": "campaign_desc:zip_csv_rows",
+      "actual": 30,
+      "expected": 30,
+      "passed": true
+    },
+    {
+      "check": "campaign_desc:staging_rows",
+      "actual": 30,
+      "expected": 30,
+      "passed": true
+    },
+    {
+      "check": "campaign_desc:lineage_contiguous",
+      "actual": [
+        1,
+        30
+      ],
+      "expected": [
+        1,
+        30
+      ],
+      "passed": true
+    },
+    {
+      "check": "campaign_table.csv:member_digest",
+      "actual": "a716f88953c9ddf8847e191d862e8d022afd19cf7419f52cbe6dde950a121f21",
+      "expected": "a716f88953c9ddf8847e191d862e8d022afd19cf7419f52cbe6dde950a121f21",
+      "passed": true
+    },
+    {
+      "check": "campaign_table:headers",
+      "actual": [
+        "DESCRIPTION",
+        "household_key",
+        "CAMPAIGN"
+      ],
+      "expected": [
+        "DESCRIPTION",
+        "household_key",
+        "CAMPAIGN"
+      ],
+      "passed": true
+    },
+    {
+      "check": "campaign_table:zip_csv_rows",
+      "actual": 7208,
+      "expected": 7208,
+      "passed": true
+    },
+    {
+      "check": "campaign_table:staging_rows",
+      "actual": 7208,
+      "expected": 7208,
+      "passed": true
+    },
+    {
+      "check": "campaign_table:lineage_contiguous",
+      "actual": [
+        1,
+        7208
+      ],
+      "expected": [
+        1,
+        7208
+      ],
+      "passed": true
+    },
+    {
+      "check": "causal_data.csv:member_digest",
+      "actual": "60ed7021fefc209c0caf36fcf95d1e93693775acfdac01fc9ee38273da88937a",
+      "expected": "60ed7021fefc209c0caf36fcf95d1e93693775acfdac01fc9ee38273da88937a",
+      "passed": true
+    },
+    {
+      "check": "causal_data:headers",
+      "actual": [
+        "PRODUCT_ID",
+        "STORE_ID",
+        "WEEK_NO",
+        "display",
+        "mailer"
+      ],
+      "expected": [
+        "PRODUCT_ID",
+        "STORE_ID",
+        "WEEK_NO",
+        "display",
+        "mailer"
+      ],
+      "passed": true
+    },
+    {
+      "check": "causal_data:zip_csv_rows",
+      "actual": 36786524,
+      "expected": 36786524,
+      "passed": true
+    },
+    {
+      "check": "causal_data:staging_rows",
+      "actual": 36786524,
+      "expected": 36786524,
+      "passed": true
+    },
+    {
+      "check": "causal_data:lineage_contiguous",
+      "actual": [
+        1,
+        36786524
+      ],
+      "expected": [
+        1,
+        36786524
+      ],
+      "passed": true
+    },
+    {
+      "check": "coupon.csv:member_digest",
+      "actual": "718f4d466df8a54bbff45f340e0b601049721b0715503394a601bac3093c727d",
+      "expected": "718f4d466df8a54bbff45f340e0b601049721b0715503394a601bac3093c727d",
+      "passed": true
+    },
+    {
+      "check": "coupon:headers",
+      "actual": [
+        "COUPON_UPC",
+        "PRODUCT_ID",
+        "CAMPAIGN"
+      ],
+      "expected": [
+        "COUPON_UPC",
+        "PRODUCT_ID",
+        "CAMPAIGN"
+      ],
+      "passed": true
+    },
+    {
+      "check": "coupon:zip_csv_rows",
+      "actual": 124548,
+      "expected": 124548,
+      "passed": true
+    },
+    {
+      "check": "coupon:staging_rows",
+      "actual": 124548,
+      "expected": 124548,
+      "passed": true
+    },
+    {
+      "check": "coupon:lineage_contiguous",
+      "actual": [
+        1,
+        124548
+      ],
+      "expected": [
+        1,
+        124548
+      ],
+      "passed": true
+    },
+    {
+      "check": "coupon_redempt.csv:member_digest",
+      "actual": "70a98f3bfb28be0dd850f19c8d806d2a23e44014546651367b21538db6fba1f8",
+      "expected": "70a98f3bfb28be0dd850f19c8d806d2a23e44014546651367b21538db6fba1f8",
+      "passed": true
+    },
+    {
+      "check": "coupon_redempt:headers",
+      "actual": [
+        "household_key",
+        "DAY",
+        "COUPON_UPC",
+        "CAMPAIGN"
+      ],
+      "expected": [
+        "household_key",
+        "DAY",
+        "COUPON_UPC",
+        "CAMPAIGN"
+      ],
+      "passed": true
+    },
+    {
+      "check": "coupon_redempt:zip_csv_rows",
+      "actual": 2318,
+      "expected": 2318,
+      "passed": true
+    },
+    {
+      "check": "coupon_redempt:staging_rows",
+      "actual": 2318,
+      "expected": 2318,
+      "passed": true
+    },
+    {
+      "check": "coupon_redempt:lineage_contiguous",
+      "actual": [
+        1,
+        2318
+      ],
+      "expected": [
+        1,
+        2318
+      ],
+      "passed": true
+    },
+    {
+      "check": "hh_demographic.csv:member_digest",
+      "actual": "3764c70d5e38b5da1206ab6d60788236d2b2e31ae3168f6382ed5880a0101123",
+      "expected": "3764c70d5e38b5da1206ab6d60788236d2b2e31ae3168f6382ed5880a0101123",
+      "passed": true
+    },
+    {
+      "check": "hh_demographic:headers",
+      "actual": [
+        "classification_1",
+        "classification_2",
+        "classification_3",
+        "HOMEOWNER_DESC",
+        "classification_5",
+        "classification_4",
+        "KID_CATEGORY_DESC",
+        "household_key"
+      ],
+      "expected": [
+        "classification_1",
+        "classification_2",
+        "classification_3",
+        "HOMEOWNER_DESC",
+        "classification_5",
+        "classification_4",
+        "KID_CATEGORY_DESC",
+        "household_key"
+      ],
+      "passed": true
+    },
+    {
+      "check": "hh_demographic:zip_csv_rows",
+      "actual": 801,
+      "expected": 801,
+      "passed": true
+    },
+    {
+      "check": "hh_demographic:staging_rows",
+      "actual": 801,
+      "expected": 801,
+      "passed": true
+    },
+    {
+      "check": "hh_demographic:lineage_contiguous",
+      "actual": [
+        1,
+        801
+      ],
+      "expected": [
+        1,
+        801
+      ],
+      "passed": true
+    },
+    {
+      "check": "product.csv:member_digest",
+      "actual": "7ecbcec41e0f1e5a51b43a359965cc50dc5586a2b900a378b64032750fedc949",
+      "expected": "7ecbcec41e0f1e5a51b43a359965cc50dc5586a2b900a378b64032750fedc949",
+      "passed": true
+    },
+    {
+      "check": "product:headers",
+      "actual": [
+        "PRODUCT_ID",
+        "MANUFACTURER",
+        "DEPARTMENT",
+        "BRAND",
+        "COMMODITY_DESC",
+        "SUB_COMMODITY_DESC",
+        "CURR_SIZE_OF_PRODUCT"
+      ],
+      "expected": [
+        "PRODUCT_ID",
+        "MANUFACTURER",
+        "DEPARTMENT",
+        "BRAND",
+        "COMMODITY_DESC",
+        "SUB_COMMODITY_DESC",
+        "CURR_SIZE_OF_PRODUCT"
+      ],
+      "passed": true
+    },
+    {
+      "check": "product:zip_csv_rows",
+      "actual": 92353,
+      "expected": 92353,
+      "passed": true
+    },
+    {
+      "check": "product:staging_rows",
+      "actual": 92353,
+      "expected": 92353,
+      "passed": true
+    },
+    {
+      "check": "product:lineage_contiguous",
+      "actual": [
+        1,
+        92353
+      ],
+      "expected": [
+        1,
+        92353
+      ],
+      "passed": true
+    },
+    {
+      "check": "transaction_data.csv:member_digest",
+      "actual": "3a685c0729cef664d634486189f774518b84f53cde7cbf701a5963238692b476",
+      "expected": "3a685c0729cef664d634486189f774518b84f53cde7cbf701a5963238692b476",
+      "passed": true
+    },
+    {
+      "check": "transaction_data:headers",
+      "actual": [
+        "household_key",
+        "BASKET_ID",
+        "DAY",
+        "PRODUCT_ID",
+        "QUANTITY",
+        "SALES_VALUE",
+        "STORE_ID",
+        "RETAIL_DISC",
+        "TRANS_TIME",
+        "WEEK_NO",
+        "COUPON_DISC",
+        "COUPON_MATCH_DISC"
+      ],
+      "expected": [
+        "household_key",
+        "BASKET_ID",
+        "DAY",
+        "PRODUCT_ID",
+        "QUANTITY",
+        "SALES_VALUE",
+        "STORE_ID",
+        "RETAIL_DISC",
+        "TRANS_TIME",
+        "WEEK_NO",
+        "COUPON_DISC",
+        "COUPON_MATCH_DISC"
+      ],
+      "passed": true
+    },
+    {
+      "check": "transaction_data:zip_csv_rows",
+      "actual": 2595732,
+      "expected": 2595732,
+      "passed": true
+    },
+    {
+      "check": "transaction_data:staging_rows",
+      "actual": 2595732,
+      "expected": 2595732,
+      "passed": true
+    },
+    {
+      "check": "transaction_data:lineage_contiguous",
+      "actual": [
+        1,
+        2595732
+      ],
+      "expected": [
+        1,
+        2595732
+      ],
+      "passed": true
+    },
+    {
+      "check": "SALES_VALUE:exact_zip_sum",
+      "actual": "8057463.08000000000001620925645",
+      "expected": "8057463.08000000000001620925645",
+      "passed": true
+    },
+    {
+      "check": "SALES_VALUE:independent_quantized_sum_vs_sql",
+      "actual": 805746308,
+      "expected": 805746308,
+      "passed": true
+    },
+    {
+      "check": "COUPON_DISC:exact_zip_sum",
+      "actual": "-42611.54",
+      "expected": "-42611.54",
+      "passed": true
+    },
+    {
+      "check": "COUPON_DISC:independent_quantized_sum_vs_sql",
+      "actual": -4261154,
+      "expected": -4261154,
+      "passed": true
+    },
+    {
+      "check": "COUPON_MATCH_DISC:exact_zip_sum",
+      "actual": "-7575.81",
+      "expected": "-7575.81",
+      "passed": true
+    },
+    {
+      "check": "COUPON_MATCH_DISC:independent_quantized_sum_vs_sql",
+      "actual": -757581,
+      "expected": -757581,
+      "passed": true
+    },
+    {
+      "check": "RETAIL_DISC:exact_zip_sum",
+      "actual": "-1398334.839999999999999479585866",
+      "expected": "-1398334.839999999999999479585866",
+      "passed": true
+    },
+    {
+      "check": "RETAIL_DISC:independent_quantized_sum_vs_sql",
+      "actual": -139833484,
+      "expected": -139833484,
+      "passed": true
+    },
+    {
+      "check": "sqlite_quick_check",
+      "actual": "ok",
+      "expected": "ok",
+      "passed": true
+    },
+    {
+      "check": "join_product:preserves_all_source_rows",
+      "actual": 2595732,
+      "expected": 2595732,
+      "passed": true
+    },
+    {
+      "check": "join_demographic:preserves_all_source_rows",
+      "actual": 2595732,
+      "expected": 2595732,
+      "passed": true
+    },
+    {
+      "check": "join_coupon_product_only:preserves_all_source_rows",
+      "actual": 2595732,
+      "expected": 2595732,
+      "passed": true
+    },
+    {
+      "check": "join_causal_exact_keys:preserves_all_source_rows",
+      "actual": 2595732,
+      "expected": 2595732,
+      "passed": true
+    },
+    {
+      "check": "causal_join:independent_weighted_rows",
+      "actual": "2596590",
+      "expected": "2596590",
+      "passed": true
+    },
+    {
+      "check": "causal_join:independent_weighted_money",
+      "actual": "805894122",
+      "expected": "805894122",
+      "passed": true
+    },
+    {
+      "check": "causal_join:independent_unmatched",
+      "actual": "2031958",
+      "expected": "2031958",
+      "passed": true
+    },
+    {
+      "check": "product_join:row_invariance",
+      "actual": "2595732",
+      "expected": "2595732",
+      "passed": true
+    },
+    {
+      "check": "product_join:money_invariance",
+      "actual": "805746308",
+      "expected": "805746308",
+      "passed": true
+    },
+    {
+      "check": "weekly_partition:money_invariance",
+      "actual": 805746308,
+      "expected": 805746308,
+      "passed": true
+    }
+  ],
+  "passed": true,
+  "seconds": 62.753
+}

@@ -1,0 +1,22 @@
+{
+  "id": "OTMC-experiment-input",
+  "version": "1.0.0",
+  "evidence": "ASM",
+  "protocol_id": "OTMC-P2-v1.0",
+  "canonical_contract": "contracts/common-v1.0.0.json",
+  "purpose": "Explicit authorization of the registered SYN M01 source copy; canonical acceptance is unchanged",
+  "allowed_variant": "M01",
+  "base_archive_pin": "research/experiment_protocol.json#input.sha256",
+  "required_proofs": [
+    "frozen protocol hash and exact registered generator code hashes",
+    "original archive, canonical model and raw staging fingerprints",
+    "M01 key-only selection and seed from the frozen specification",
+    "overlay digest and original versus changed physical-row payloads",
+    "actual changed CSV digest and unchanged source row count",
+    "only display and mailer changed; all keys and transaction/product records unchanged"
+  ],
+  "expected_source_override": "Only causal_data.csv member path/hash in an authorized experiment context",
+  "other_validation": "All common contract rules remain active; no C3 external oracle injected into C",
+  "unknown_or_unregistered_overlay": "block",
+  "canonical_mode": "continue to require the original ZIP and member hashes"
+}

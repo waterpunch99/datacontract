@@ -1,0 +1,29 @@
+{
+  "passed": true,
+  "cells": 92546,
+  "sample_trace_digest": "85747cd75e58630cd4f4b725dcd9da8821b0fe03ef570dc6f69e0f8eab1a4577",
+  "samples": 16,
+  "manual_review": "pending",
+  "row_counts": {
+    "transaction": 2595732,
+    "causal": 36786524
+  },
+  "money_diagnostics": {
+    "SALES_VALUE": {
+      "raw_exact_dollars": "8057463.08000000000001620925645",
+      "rounded_cents": 805746308
+    },
+    "RETAIL_DISC": {
+      "raw_exact_dollars": "-1398334.839999999999999479585866",
+      "rounded_cents": -139833484
+    },
+    "COUPON_DISC": {
+      "raw_exact_dollars": "-42611.54",
+      "rounded_cents": -4261154
+    },
+    "COUPON_MATCH_DISC": {
+      "raw_exact_dollars": "-7575.81",
+      "rounded_cents": -757581
+    }
+  }
+}

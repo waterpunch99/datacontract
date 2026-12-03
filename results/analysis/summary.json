@@ -1,0 +1,96 @@
+{
+  "run_id": "20261109T162719408588Z",
+  "data_version": "5e0a3d72fe8562fe0ab995f70fb58b74359e8ec4bbccd1521e2b137da0558f9a",
+  "evidence": "OBS for E1 and validation; SYN for E2 controlled changes",
+  "oracle_cells": 92546,
+  "row_counts": {
+    "transaction": 2595732,
+    "causal": 36786524
+  },
+  "manual_samples": 16,
+  "e1": {
+    "all_primary_cells_match": {
+      "A_direct": false,
+      "A_exists": true,
+      "B": true,
+      "C": true
+    },
+    "retailer_receipts_cents": 805746308,
+    "display_recorded_receipts_cents": 72445460,
+    "direct_promotion_S1_error_cents": 147814,
+    "direct_C3_error_cents": 0,
+    "H1_condition": "conditional_support_only",
+    "safe_independent_A_improvement_cents": 0
+  },
+  "e2": {
+    "detection": {
+      "rows": [
+        {
+          "case": "N00",
+          "truth": "normal",
+          "covered": false,
+          "valid": true,
+          "detected": false,
+          "classification": "TN"
+        },
+        {
+          "case": "J01",
+          "truth": "corrupted",
+          "covered": true,
+          "valid": true,
+          "detected": true,
+          "classification": "TP"
+        },
+        {
+          "case": "M01",
+          "truth": "corrupted",
+          "covered": false,
+          "valid": true,
+          "detected": false,
+          "classification": "FN"
+        }
+      ],
+      "broad_counts": {
+        "TP": 1,
+        "FN": 1,
+        "FP": 0,
+        "TN": 1,
+        "NA": 0
+      },
+      "positive_denominator": 2,
+      "negative_denominator": 1,
+      "covered_positive_denominator": 1,
+      "unit": "scenario; not expanded rows or normal-control subassertions",
+      "artifact_references": {
+        "N00": [
+          "E1_B.csv",
+          "E1_C.csv",
+          "N00_normal_controls.json"
+        ],
+        "J01": [
+          "E2_J01_B.csv",
+          "E2_J01_C.csv"
+        ],
+        "M01": [
+          "E2_M01_B.csv",
+          "E2_M01_C.csv"
+        ]
+      }
+    },
+    "H2_declared_detection_and_clean_condition": true,
+    "M01_blind_spot_observed": true,
+    "normal_data_rejected_rows": 0,
+    "normal_data_denominator": 2595732
+  },
+  "post_run_checks": 119,
+  "post_run_passed": true,
+  "explanatory_E1_diagnostic": {
+    "multiple_relation_transaction_rows": 858,
+    "extra_S1_join_rows": 858,
+    "extra_S1_cents": 147814,
+    "max_qualified_records_per_multiple_key": 1,
+    "multiple_qualified_source_rows": 0,
+    "extra_C3_cents": 0
+  },
+  "hypothesis_scope": "deterministic fixed snapshot/rules; Phase 1 fanout was already known; no population/causal inference"
+}

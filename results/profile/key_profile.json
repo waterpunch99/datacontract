@@ -1,0 +1,254 @@
+[
+  {
+    "table": "campaign_desc",
+    "key": "campaign",
+    "columns": [
+      "CAMPAIGN"
+    ],
+    "distinct_groups": 30,
+    "duplicate_groups": 0,
+    "rows_in_duplicate_groups": 0,
+    "excess_rows": 0,
+    "max_multiplicity": 1
+  },
+  {
+    "table": "campaign_desc",
+    "key": "all_original_columns",
+    "columns": [
+      "DESCRIPTION",
+      "CAMPAIGN",
+      "START_DAY",
+      "END_DAY"
+    ],
+    "distinct_groups": 30,
+    "duplicate_groups": 0,
+    "rows_in_duplicate_groups": 0,
+    "excess_rows": 0,
+    "max_multiplicity": 1
+  },
+  {
+    "table": "campaign_table",
+    "key": "household_campaign",
+    "columns": [
+      "household_key",
+      "CAMPAIGN"
+    ],
+    "distinct_groups": 7208,
+    "duplicate_groups": 0,
+    "rows_in_duplicate_groups": 0,
+    "excess_rows": 0,
+    "max_multiplicity": 1
+  },
+  {
+    "table": "campaign_table",
+    "key": "all_original_columns",
+    "columns": [
+      "DESCRIPTION",
+      "household_key",
+      "CAMPAIGN"
+    ],
+    "distinct_groups": 7208,
+    "duplicate_groups": 0,
+    "rows_in_duplicate_groups": 0,
+    "excess_rows": 0,
+    "max_multiplicity": 1
+  },
+  {
+    "table": "coupon",
+    "key": "coupon_product_campaign",
+    "columns": [
+      "COUPON_UPC",
+      "PRODUCT_ID",
+      "CAMPAIGN"
+    ],
+    "distinct_groups": 119384,
+    "duplicate_groups": 1824,
+    "rows_in_duplicate_groups": 6988,
+    "excess_rows": 5164,
+    "max_multiplicity": 19
+  },
+  {
+    "table": "coupon",
+    "key": "coupon_campaign",
+    "columns": [
+      "COUPON_UPC",
+      "CAMPAIGN"
+    ],
+    "distinct_groups": 1397,
+    "duplicate_groups": 1340,
+    "rows_in_duplicate_groups": 124491,
+    "excess_rows": 123151,
+    "max_multiplicity": 14477
+  },
+  {
+    "table": "coupon",
+    "key": "all_original_columns",
+    "columns": [
+      "COUPON_UPC",
+      "PRODUCT_ID",
+      "CAMPAIGN"
+    ],
+    "distinct_groups": 119384,
+    "duplicate_groups": 1824,
+    "rows_in_duplicate_groups": 6988,
+    "excess_rows": 5164,
+    "max_multiplicity": 19
+  },
+  {
+    "table": "coupon_redempt",
+    "key": "household_day_coupon_campaign",
+    "columns": [
+      "household_key",
+      "DAY",
+      "COUPON_UPC",
+      "CAMPAIGN"
+    ],
+    "distinct_groups": 2318,
+    "duplicate_groups": 0,
+    "rows_in_duplicate_groups": 0,
+    "excess_rows": 0,
+    "max_multiplicity": 1
+  },
+  {
+    "table": "coupon_redempt",
+    "key": "all_original_columns",
+    "columns": [
+      "household_key",
+      "DAY",
+      "COUPON_UPC",
+      "CAMPAIGN"
+    ],
+    "distinct_groups": 2318,
+    "duplicate_groups": 0,
+    "rows_in_duplicate_groups": 0,
+    "excess_rows": 0,
+    "max_multiplicity": 1
+  },
+  {
+    "table": "hh_demographic",
+    "key": "household",
+    "columns": [
+      "household_key"
+    ],
+    "distinct_groups": 801,
+    "duplicate_groups": 0,
+    "rows_in_duplicate_groups": 0,
+    "excess_rows": 0,
+    "max_multiplicity": 1
+  },
+  {
+    "table": "hh_demographic",
+    "key": "all_original_columns",
+    "columns": [
+      "classification_1",
+      "classification_2",
+      "classification_3",
+      "HOMEOWNER_DESC",
+      "classification_5",
+      "classification_4",
+      "KID_CATEGORY_DESC",
+      "household_key"
+    ],
+    "distinct_groups": 801,
+    "duplicate_groups": 0,
+    "rows_in_duplicate_groups": 0,
+    "excess_rows": 0,
+    "max_multiplicity": 1
+  },
+  {
+    "table": "product",
+    "key": "product",
+    "columns": [
+      "PRODUCT_ID"
+    ],
+    "distinct_groups": 92353,
+    "duplicate_groups": 0,
+    "rows_in_duplicate_groups": 0,
+    "excess_rows": 0,
+    "max_multiplicity": 1
+  },
+  {
+    "table": "product",
+    "key": "all_original_columns",
+    "columns": [
+      "PRODUCT_ID",
+      "MANUFACTURER",
+      "DEPARTMENT",
+      "BRAND",
+      "COMMODITY_DESC",
+      "SUB_COMMODITY_DESC",
+      "CURR_SIZE_OF_PRODUCT"
+    ],
+    "distinct_groups": 92353,
+    "duplicate_groups": 0,
+    "rows_in_duplicate_groups": 0,
+    "excess_rows": 0,
+    "max_multiplicity": 1
+  },
+  {
+    "table": "transaction_data",
+    "key": "basket_product",
+    "columns": [
+      "BASKET_ID",
+      "PRODUCT_ID"
+    ],
+    "distinct_groups": 2595732,
+    "duplicate_groups": 0,
+    "rows_in_duplicate_groups": 0,
+    "excess_rows": 0,
+    "max_multiplicity": 1
+  },
+  {
+    "table": "transaction_data",
+    "key": "all_original_columns",
+    "columns": [
+      "household_key",
+      "BASKET_ID",
+      "DAY",
+      "PRODUCT_ID",
+      "QUANTITY",
+      "SALES_VALUE",
+      "STORE_ID",
+      "RETAIL_DISC",
+      "TRANS_TIME",
+      "WEEK_NO",
+      "COUPON_DISC",
+      "COUPON_MATCH_DISC"
+    ],
+    "distinct_groups": 2595732,
+    "duplicate_groups": 0,
+    "rows_in_duplicate_groups": 0,
+    "excess_rows": 0,
+    "max_multiplicity": 1
+  },
+  {
+    "table": "causal_data",
+    "key": "product_store_week",
+    "columns": [
+      "PRODUCT_ID",
+      "STORE_ID",
+      "WEEK_NO"
+    ],
+    "distinct_groups": 36771279,
+    "duplicate_groups": 15245,
+    "rows_in_duplicate_groups": 30490,
+    "excess_rows": 15245,
+    "max_multiplicity": 2
+  },
+  {
+    "table": "causal_data",
+    "key": "all_original_columns",
+    "columns": [
+      "PRODUCT_ID",
+      "STORE_ID",
+      "WEEK_NO",
+      "display",
+      "mailer"
+    ],
+    "distinct_groups": 36786524,
+    "duplicate_groups": 0,
+    "rows_in_duplicate_groups": 0,
+    "excess_rows": 0,
+    "max_multiplicity": 1
+  }
+]

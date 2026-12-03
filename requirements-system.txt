@@ -1,0 +1,6 @@
+# Native packages for figure export only; no Python dependencies.
+# Tested installed Debian/Ubuntu versions (record platform in analysis_environment.json):
+libcairo2=1.18.4-3
+fonts-dejavu-core=2.37-8build1
+# Equivalent Cairo 1.18.4 + DejaVu Sans on another OS is acceptable;
+# numeric CSV/JSON verification does not depend on the rendering backend.

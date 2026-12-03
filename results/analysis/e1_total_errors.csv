@@ -1,0 +1,9 @@
+experiment,evidence,variant,consumer,metric,grain,oracle_cents,estimate_cents,error_cents,publication_status,reference_denominator_cents,original_transaction_rows,zip_sha256
+E1,OBS query reproduction,A_direct,promotion,S1,all,805746308,805894122,147814,available,805746308,2595732,5e0a3d72fe8562fe0ab995f70fb58b74359e8ec4bbccd1521e2b137da0558f9a
+E1,OBS query reproduction,A_direct,promotion,C3,all,72445460,72445460,0,available,72445460,2595732,5e0a3d72fe8562fe0ab995f70fb58b74359e8ec4bbccd1521e2b137da0558f9a
+E1,OBS query reproduction,A_exists,promotion,S1,all,805746308,805746308,0,available,805746308,2595732,5e0a3d72fe8562fe0ab995f70fb58b74359e8ec4bbccd1521e2b137da0558f9a
+E1,OBS query reproduction,A_exists,promotion,C3,all,72445460,72445460,0,available,72445460,2595732,5e0a3d72fe8562fe0ab995f70fb58b74359e8ec4bbccd1521e2b137da0558f9a
+E1,OBS query reproduction,B,promotion,S1,all,805746308,805746308,0,available,805746308,2595732,5e0a3d72fe8562fe0ab995f70fb58b74359e8ec4bbccd1521e2b137da0558f9a
+E1,OBS query reproduction,B,promotion,C3,all,72445460,72445460,0,available,72445460,2595732,5e0a3d72fe8562fe0ab995f70fb58b74359e8ec4bbccd1521e2b137da0558f9a
+E1,OBS query reproduction,C,promotion,S1,all,805746308,805746308,0,available,805746308,2595732,5e0a3d72fe8562fe0ab995f70fb58b74359e8ec4bbccd1521e2b137da0558f9a
+E1,OBS query reproduction,C,promotion,C3,all,72445460,72445460,0,available,72445460,2595732,5e0a3d72fe8562fe0ab995f70fb58b74359e8ec4bbccd1521e2b137da0558f9a

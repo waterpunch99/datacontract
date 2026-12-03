@@ -1,0 +1,26 @@
+{
+  "selected_run": "20261109T162719408588Z",
+  "reason": "first completed full comparison after diagnosed indexing fix; incomplete attempt retained",
+  "elapsed_seconds_from_file_metadata": 561.112,
+  "timing_limitation": "status file mtime minus registration; approximate preparation guidance only, not performance evaluation",
+  "attempts": [
+    {
+      "run_id": "20261109T161345206236Z",
+      "mode": "oracles_only",
+      "status": "oracles_agree_manual_review_pending",
+      "selected": false
+    },
+    {
+      "run_id": "20261109T161827707962Z",
+      "mode": "final_comparisons",
+      "status": "interrupted_not_promoted",
+      "selected": false
+    },
+    {
+      "run_id": "20261109T162719408588Z",
+      "mode": "final_comparisons",
+      "status": "comparison_complete",
+      "selected": true
+    }
+  ]
+}

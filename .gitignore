@@ -1,0 +1,25 @@
+/data/raw/*
+!/data/raw/.gitkeep
+/data/extracted/
+/data/work/
+/.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+/results/private/
+# Full per-group comparison exports are regenerated locally; retain summaries.
+/results/experiments/*/*.csv
+
+# Local SQLite copies and temporary files
+*.sqlite
+*.sqlite-journal
+*.sqlite-shm
+*.sqlite-wal
+
+# Local environment variables
+.env
+.env.*
+!.env.example
+
+# OS metadata
+.DS_Store

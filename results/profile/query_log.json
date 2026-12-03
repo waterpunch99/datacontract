@@ -1,0 +1,422 @@
+[
+  {
+    "name": "key_campaign_desc_campaign",
+    "sha256_sql": "c8394b1dbea9345a76f5d9533fa1014b955e5b6e9c9253cd8979aae3dc0006cc",
+    "seconds": 0.0,
+    "output_rows": 1,
+    "output": "results/profile/key_campaign_desc_campaign.csv"
+  },
+  {
+    "name": "key_campaign_desc_all_original_columns",
+    "sha256_sql": "3f669b3c15a7776fcc89d7687941d6eed70079bf77ac9bf21dd618613a75e613",
+    "seconds": 0.0,
+    "output_rows": 1,
+    "output": "results/profile/key_campaign_desc_all_original_columns.csv"
+  },
+  {
+    "name": "distinct_campaign_desc",
+    "sha256_sql": "52910ee1d4fe43782673b3ae7832350989368217139fd1b9d3c5866e192a8ae2",
+    "seconds": 0.0,
+    "output_rows": 1,
+    "output": "results/profile/distinct_campaign_desc.csv"
+  },
+  {
+    "name": "key_campaign_table_household_campaign",
+    "sha256_sql": "8748826462151dd184b1b2f60a4fb6f86240e25b50b13b7aaa4ddb7af222817e",
+    "seconds": 0.002,
+    "output_rows": 1,
+    "output": "results/profile/key_campaign_table_household_campaign.csv"
+  },
+  {
+    "name": "key_campaign_table_all_original_columns",
+    "sha256_sql": "e5e6110ea6b77020a26f50b4b5f3155c354ce105d1774dd3c5c98d9ebe072b8b",
+    "seconds": 0.005,
+    "output_rows": 1,
+    "output": "results/profile/key_campaign_table_all_original_columns.csv"
+  },
+  {
+    "name": "distinct_campaign_table",
+    "sha256_sql": "ad2a3a853b3a69c57ba1bfb969cfbdfbf40fbb4afee03135967b2abba358d891",
+    "seconds": 0.002,
+    "output_rows": 1,
+    "output": "results/profile/distinct_campaign_table.csv"
+  },
+  {
+    "name": "key_coupon_coupon_product_campaign",
+    "sha256_sql": "964dbb6a56769cdbdd1578aa670a6fee484e649412e934540e30f2564a138dc1",
+    "seconds": 0.033,
+    "output_rows": 1,
+    "output": "results/profile/key_coupon_coupon_product_campaign.csv"
+  },
+  {
+    "name": "key_coupon_coupon_campaign",
+    "sha256_sql": "166e98032fc5f479febf322d1c599a9c38d57c76d352fd1d61c72b8486c9501f",
+    "seconds": 0.006,
+    "output_rows": 1,
+    "output": "results/profile/key_coupon_coupon_campaign.csv"
+  },
+  {
+    "name": "key_coupon_all_original_columns",
+    "sha256_sql": "964dbb6a56769cdbdd1578aa670a6fee484e649412e934540e30f2564a138dc1",
+    "seconds": 0.029,
+    "output_rows": 1,
+    "output": "results/profile/key_coupon_all_original_columns.csv"
+  },
+  {
+    "name": "distinct_coupon",
+    "sha256_sql": "6be005267c1187d658a282f250f6767f5c7cc5bff1ea30fd296fc678c44147b2",
+    "seconds": 0.041,
+    "output_rows": 1,
+    "output": "results/profile/distinct_coupon.csv"
+  },
+  {
+    "name": "key_coupon_redempt_household_day_coupon_campaign",
+    "sha256_sql": "9ee4a4f4877d0bb7993643f991e6bac5f24638f2320cc5e87ae4fbdc5652aeda",
+    "seconds": 0.001,
+    "output_rows": 1,
+    "output": "results/profile/key_coupon_redempt_household_day_coupon_campaign.csv"
+  },
+  {
+    "name": "key_coupon_redempt_all_original_columns",
+    "sha256_sql": "9ee4a4f4877d0bb7993643f991e6bac5f24638f2320cc5e87ae4fbdc5652aeda",
+    "seconds": 0.001,
+    "output_rows": 1,
+    "output": "results/profile/key_coupon_redempt_all_original_columns.csv"
+  },
+  {
+    "name": "distinct_coupon_redempt",
+    "sha256_sql": "73b84023844e39027a0d08db1ff43fa4b05ebfdbbdd5867d0581267c0883544a",
+    "seconds": 0.001,
+    "output_rows": 1,
+    "output": "results/profile/distinct_coupon_redempt.csv"
+  },
+  {
+    "name": "key_hh_demographic_household",
+    "sha256_sql": "1e53771ef85afd462ec7bd2f075f88ee75b3f915950be12de7db41c859417642",
+    "seconds": 0.0,
+    "output_rows": 1,
+    "output": "results/profile/key_hh_demographic_household.csv"
+  },
+  {
+    "name": "key_hh_demographic_all_original_columns",
+    "sha256_sql": "a818cc71e42fcea6101dca68b87c430b8e95f9614d837f04b07ba9c16bd78c4e",
+    "seconds": 0.001,
+    "output_rows": 1,
+    "output": "results/profile/key_hh_demographic_all_original_columns.csv"
+  },
+  {
+    "name": "distinct_hh_demographic",
+    "sha256_sql": "bec2dffba5e85a11fc66251ce9222d2be28d96a2ec438861c19ae1264a820dbc",
+    "seconds": 0.001,
+    "output_rows": 1,
+    "output": "results/profile/distinct_hh_demographic.csv"
+  },
+  {
+    "name": "key_product_product",
+    "sha256_sql": "799080960b3b4bb6348bb468ee78dea88c37c37614d611c0374344fca7803fcb",
+    "seconds": 0.022,
+    "output_rows": 1,
+    "output": "results/profile/key_product_product.csv"
+  },
+  {
+    "name": "key_product_all_original_columns",
+    "sha256_sql": "f897a953f9722fd39dbd3b175d1f4d64a6c4a9ce578a6c592039d5f27966d7a8",
+    "seconds": 0.068,
+    "output_rows": 1,
+    "output": "results/profile/key_product_all_original_columns.csv"
+  },
+  {
+    "name": "distinct_product",
+    "sha256_sql": "15c70f9ba82e787f4469f76898b3f49c5b0a59dd2cd21b6b665dfbf484505319",
+    "seconds": 0.091,
+    "output_rows": 1,
+    "output": "results/profile/distinct_product.csv"
+  },
+  {
+    "name": "key_transaction_data_basket_product",
+    "sha256_sql": "c50e327e748d381345f4c35b7d76e3fd18fb18d47f4fdf7f83cedb2864a869a8",
+    "seconds": 0.626,
+    "output_rows": 1,
+    "output": "results/profile/key_transaction_data_basket_product.csv"
+  },
+  {
+    "name": "key_transaction_data_all_original_columns",
+    "sha256_sql": "12507fa1a21986092f31fead446864fb7d26489b25b1274be8196c6a4ad5dd11",
+    "seconds": 4.357,
+    "output_rows": 1,
+    "output": "results/profile/key_transaction_data_all_original_columns.csv"
+  },
+  {
+    "name": "distinct_transaction_data",
+    "sha256_sql": "a24a69efaa24c516105f59062984cd5631975b0c76333f497afaf66f2fac6a11",
+    "seconds": 3.257,
+    "output_rows": 1,
+    "output": "results/profile/distinct_transaction_data.csv"
+  },
+  {
+    "name": "key_causal_data_product_store_week",
+    "sha256_sql": "c9c24a9dbdb0b176d20deae521faf16520ef3594d35c89ff37cc0a44adbc3c53",
+    "seconds": 10.663,
+    "output_rows": 1,
+    "output": "results/profile/key_causal_data_product_store_week.csv"
+  },
+  {
+    "name": "key_causal_data_all_original_columns",
+    "sha256_sql": "f173fe2231dc980c6c78309c9778122e0133ea8af481d3158cb435ef0fa3cb93",
+    "seconds": 14.647,
+    "output_rows": 1,
+    "output": "results/profile/key_causal_data_all_original_columns.csv"
+  },
+  {
+    "name": "distinct_causal_data",
+    "sha256_sql": "098e73e79279abc0b0a83215a189710cc9723bdd65ad0a0b541ebd5b382bda7d",
+    "seconds": 11.494,
+    "output_rows": 1,
+    "output": "results/profile/distinct_causal_data.csv"
+  },
+  {
+    "name": "fk_transaction_product",
+    "sha256_sql": "a6a2d5b944edabdcd9fbacf859df8b230ce3a8eea13f29bbb943b7b5bc6521bc",
+    "seconds": 0.935,
+    "output_rows": 1,
+    "output": "results/profile/fk_transaction_product.csv"
+  },
+  {
+    "name": "fk_coupon_product",
+    "sha256_sql": "4b012c865bb4434d37b9274b2a545a84652eb78a06cdcd48f31cf20c1437676e",
+    "seconds": 0.028,
+    "output_rows": 1,
+    "output": "results/profile/fk_coupon_product.csv"
+  },
+  {
+    "name": "fk_causal_product",
+    "sha256_sql": "481b3c625146ef1529a50b38f2781ab3f36f51bd4acd4f052b5f180f1d18702f",
+    "seconds": 8.642,
+    "output_rows": 1,
+    "output": "results/profile/fk_causal_product.csv"
+  },
+  {
+    "name": "fk_campaign_desc",
+    "sha256_sql": "c86899f038a06383f0d4758d37dbe802b81c37ae90a173f5aa76dba4c8672aa1",
+    "seconds": 0.001,
+    "output_rows": 1,
+    "output": "results/profile/fk_campaign_desc.csv"
+  },
+  {
+    "name": "fk_coupon_campaign",
+    "sha256_sql": "ea6c06b0e94f415d73d990fcdd9f992cf408556bf5ea51f13ac6000d7eef4e1c",
+    "seconds": 0.017,
+    "output_rows": 1,
+    "output": "results/profile/fk_coupon_campaign.csv"
+  },
+  {
+    "name": "fk_redemption_campaign",
+    "sha256_sql": "fed404b77d939e3c243ba98fa568d45fda846daad3dc6508ad82797f0ebb0e79",
+    "seconds": 0.001,
+    "output_rows": 1,
+    "output": "results/profile/fk_redemption_campaign.csv"
+  },
+  {
+    "name": "fk_demographic_household",
+    "sha256_sql": "9b72170ed5b516381bb2effad4657d6413f5161082b783c140d7e323e42de917",
+    "seconds": 0.0,
+    "output_rows": 1,
+    "output": "results/profile/fk_demographic_household.csv"
+  },
+  {
+    "name": "fk_campaign_household",
+    "sha256_sql": "a5a2d17236e6de6f12dd06a188b52190ab24e89f7e842cb1c06f88d67e62aa47",
+    "seconds": 0.001,
+    "output_rows": 1,
+    "output": "results/profile/fk_campaign_household.csv"
+  },
+  {
+    "name": "fk_redemption_household",
+    "sha256_sql": "6c8c652674e6e1ed2d315c88d59ee56c7e6d20a108c3f2286235b21c8be5561b",
+    "seconds": 0.001,
+    "output_rows": 1,
+    "output": "results/profile/fk_redemption_household.csv"
+  },
+  {
+    "name": "fk_redemption_household_campaign",
+    "sha256_sql": "42580078c93f17021d68a28b5ed1cb46a66225e13f324d6921e36c5ef9fef908",
+    "seconds": 0.001,
+    "output_rows": 1,
+    "output": "results/profile/fk_redemption_household_campaign.csv"
+  },
+  {
+    "name": "fk_redemption_coupon_campaign",
+    "sha256_sql": "9d8d6c90b2f73e1fe06f8eb4516bd183589a0f36b36c3b7dba35efe7f0239478",
+    "seconds": 0.001,
+    "output_rows": 1,
+    "output": "results/profile/fk_redemption_coupon_campaign.csv"
+  },
+  {
+    "name": "transaction_overview",
+    "sha256_sql": "61c25d4f594e79edb6835a2892efc823868480031a0f77d19b1a738e95d10efc",
+    "seconds": 2.276,
+    "output_rows": 1,
+    "output": "results/profile/transaction_overview.csv"
+  },
+  {
+    "name": "basket_consistency",
+    "sha256_sql": "58771e9be5418704a247f4b255cb655c8dcaa37f8f4bd6623e78b06adc43f48b",
+    "seconds": 1.053,
+    "output_rows": 1,
+    "output": "results/profile/basket_consistency.csv"
+  },
+  {
+    "name": "day_week_mapping",
+    "sha256_sql": "4b9df999f1fda8f851c3e8bf7ed9d45c6204792c9a674f884e4a4ff638eda290",
+    "seconds": 0.886,
+    "output_rows": 102,
+    "output": "results/profile/day_week_mapping.csv"
+  },
+  {
+    "name": "transaction_weekly",
+    "sha256_sql": "26594f6f18d6d0cf61307640d40bdda97403f71c6dfd2afa712993c10be96913",
+    "seconds": 0.773,
+    "output_rows": 102,
+    "output": "results/profile/transaction_weekly.csv"
+  },
+  {
+    "name": "observed_day_week_pairs",
+    "sha256_sql": "47751502301d222d1b1a3681a7a08927ab236fc3572d8840094e2cdf1ed4b435",
+    "seconds": 0.577,
+    "output_rows": 711,
+    "output": "results/profile/observed_day_week_pairs.csv"
+  },
+  {
+    "name": "quantity_by_department",
+    "sha256_sql": "732d70abb91fdae757715e7fc1be814ca491f92a713960088ba3ac7e1c8aafc9",
+    "seconds": 3.118,
+    "output_rows": 44,
+    "output": "results/profile/quantity_by_department.csv"
+  },
+  {
+    "name": "campaign_summary",
+    "sha256_sql": "bb4c14f0d39e8875ef8654f05e43d0f6ab1de0b664f9a821239df2a745a9cda7",
+    "seconds": 0.005,
+    "output_rows": 3,
+    "output": "results/profile/campaign_summary.csv"
+  },
+  {
+    "name": "coupon_upc_scope",
+    "sha256_sql": "6d8a2dd6a5ee571de502a18a4b56460f87627672239fd0e7ccf22694768dd2fc",
+    "seconds": 0.02,
+    "output_rows": 1,
+    "output": "results/profile/coupon_upc_scope.csv"
+  },
+  {
+    "name": "coupon_product_campaign_multiplicity",
+    "sha256_sql": "3022fd6ba33891c57079160eb4048390fc4035eeefd493104490c77564f26fe0",
+    "seconds": 0.094,
+    "output_rows": 1,
+    "output": "results/profile/coupon_product_campaign_multiplicity.csv"
+  },
+  {
+    "name": "redemption_timing",
+    "sha256_sql": "999e81b0e038bceebfa6846dff2b3e5bd1dbb2bb19686dc95db8b732a34fa126",
+    "seconds": 0.002,
+    "output_rows": 1,
+    "output": "results/profile/redemption_timing.csv"
+  },
+  {
+    "name": "causal_overview",
+    "sha256_sql": "ed93bd2c1709a7166f8190f606df8ff5a05e491746f778372d2004b2bc2a0e4e",
+    "seconds": 5.388,
+    "output_rows": 1,
+    "output": "results/profile/causal_overview.csv"
+  },
+  {
+    "name": "causal_codes",
+    "sha256_sql": "2e37ec963958ff35f273ebc43acc3f3567a1e387a7edfe6ef88adef4e729f599",
+    "seconds": 27.138,
+    "output_rows": 108,
+    "output": "results/profile/causal_codes.csv"
+  },
+  {
+    "name": "join_product",
+    "sha256_sql": "c12f0ee108bef986e389b3d09588ac5f08eff0a17895d59e83354cd4972fa319",
+    "seconds": 1.425,
+    "output_rows": 1,
+    "output": "results/profile/join_product.csv"
+  },
+  {
+    "name": "join_demographic",
+    "sha256_sql": "7e9cd580dece70e77ee3a266f22b83b59da860400b170e72da3101449ffe6810",
+    "seconds": 1.076,
+    "output_rows": 1,
+    "output": "results/profile/join_demographic.csv"
+  },
+  {
+    "name": "join_coupon_product_only",
+    "sha256_sql": "1323d603e806eadf8491c07f4d91a0b28794bf305776988323507eebdb4e37c4",
+    "seconds": 1.814,
+    "output_rows": 1,
+    "output": "results/profile/join_coupon_product_only.csv"
+  },
+  {
+    "name": "join_causal_exact_keys",
+    "sha256_sql": "9ba286d8138ca189da5fd2da2b51c7947f8c4f50c1c9ef5b3a9182683d5f81e9",
+    "seconds": 4.332,
+    "output_rows": 1,
+    "output": "results/profile/join_causal_exact_keys.csv"
+  },
+  {
+    "name": "join_causal_weight_check",
+    "sha256_sql": "657ef3c7bb25fe5c0244d9cf3e733bab56aea2657fba077084955faa65ee3906",
+    "seconds": 5.358,
+    "output_rows": 1,
+    "output": "results/profile/join_causal_weight_check.csv"
+  },
+  {
+    "name": "causal_key_distribution",
+    "sha256_sql": "46581353cee03d50c30f29b6f361e217c74d6a7103f200e43ec012bcec9b6662",
+    "seconds": 6.579,
+    "output_rows": 2,
+    "output": "results/profile/causal_key_distribution.csv"
+  },
+  {
+    "name": "causal_conflicting_attributes",
+    "sha256_sql": "599d49188e9e23ea09617b64db526290af67b9a7bc38808d04aeebc7a651d640",
+    "seconds": 15.976,
+    "output_rows": 1,
+    "output": "results/profile/causal_conflicting_attributes.csv"
+  },
+  {
+    "name": "redemption_join_ambiguity",
+    "sha256_sql": "3ea1c33a370792fc492f6dc8ff1c3084448719e9da0e79be5c2c31f8628715d4",
+    "seconds": 0.038,
+    "output_rows": 1,
+    "output": "results/profile/redemption_join_ambiguity.csv"
+  },
+  {
+    "name": "repeated_basket_product_examples",
+    "sha256_sql": "562eb55900832c6d7206c6863eeef3aa0e77ea37a44f89bde714ec9471c89046",
+    "seconds": 0.45,
+    "output_rows": 0,
+    "output": "results/private/repeated_basket_product_examples.csv"
+  },
+  {
+    "name": "conflicting_causal_examples",
+    "sha256_sql": "c6a01923f4b89a58bb6e3a4336fe72ffcaaa39760c390d44e6fc3d794dce326a",
+    "seconds": 0.006,
+    "output_rows": 10,
+    "output": "results/private/conflicting_causal_examples.csv"
+  },
+  {
+    "name": "noncent_examples",
+    "sha256_sql": "b88338583bbb0df36c8bfbe8f1b4c187657f7b392278f6a77599fab16a9f05c8",
+    "seconds": 0.257,
+    "output_rows": 20,
+    "output": "results/private/noncent_examples.csv"
+  },
+  {
+    "name": "redemption_outside_campaign_examples",
+    "sha256_sql": "ef7e799b1f60b42b2160aec7fc7e4dbe230ae0b79936cc913a36c0036494233b",
+    "seconds": 0.001,
+    "output_rows": 0,
+    "output": "results/private/redemption_outside_campaign_examples.csv"
+  }
+]

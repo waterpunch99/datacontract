@@ -1,0 +1,58 @@
+{
+  "checked_on": "2026-11-10",
+  "timezone": "Asia/Seoul",
+  "purpose": "Final report source recheck; does not change the pinned dataset or protocol",
+  "sources": [
+    {
+      "id": "D1",
+      "title": "dunnhumby Source Files — The Complete Journey",
+      "url": "https://www.dunnhumby.com/source-files/",
+      "location": "The Complete Journey / What's inside? / What's it for?",
+      "access": "official page opened",
+      "used_claim": "Two-year representation of frequent-shopping household transactions; classroom/research context",
+      "accessed_on": "2026-11-10"
+    },
+    {
+      "id": "D2",
+      "title": "The Complete Journey User guide",
+      "url": "https://www.dunnhumby.com/source-files/",
+      "location": "Bundled PDF: p.2 scope; p.3 transaction/discounts; p.4 campaign; p.5 product/coupon/redemption; p.6 display/mailer",
+      "access": "original bundled guide inspected; member hash retained in source_manifest.json",
+      "used_claim": "Source field meanings and unobservable coupon receipt/attribution boundaries",
+      "copyright_year": "2023",
+      "accessed_on": "2026-11-09"
+    },
+    {
+      "id": "D3",
+      "title": "dunnhumby Terms & Conditions",
+      "url": "https://www.dunnhumby.com/terms-and-conditions/",
+      "location": "A.1 Copyright Information; B. Disclaimer",
+      "access": "official page opened",
+      "used_claim": "Research/personal/non-commercial conditions and reserved rights; not a confirmed dataset-specific redistribution grant",
+      "accessed_on": "2026-11-10"
+    },
+    {
+      "id": "T1",
+      "title": "토스플레이스 주문 - 개념 상세",
+      "url": "https://docs.tossplace.com/reference/open-api/order/order-model.html",
+      "location": "Types / Order / OrderLineItem / OrderState",
+      "access": "official page opened",
+      "used_claim": "Order, lineItems, orderState and payments are represented as distinct concepts; no dataset field equivalence",
+      "accessed_on": "2026-11-10"
+    },
+    {
+      "id": "T2",
+      "title": "토스플레이스 Payment API",
+      "url": "https://docs.tossplace.com/reference/open-api/payment.html",
+      "location": "Types / Payment / PaymentState; Methods / 주문의 결제건 모두 조회; Events",
+      "access": "official reference opened at the recorded URL",
+      "used_claim": "Payment has an order reference and a payment state, and approval/cancellation event concepts; conceptual comparison only",
+      "accessed_on": "2026-11-10"
+    }
+  ],
+  "limitations": [
+    "Official-server ZIP bytes/checksum were not independently matched",
+    "Website terms are not treated as definitive legal clearance for public publication of derived data",
+    "No external publication, API access with merchant credentials, or data transmission performed"
+  ]
+}

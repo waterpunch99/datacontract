@@ -1,0 +1,8 @@
+{
+  "status": "interrupted_not_promoted",
+  "comparisons_executed": false,
+  "candidate_computation_may_have_started": true,
+  "partial_outputs_are_final": false,
+  "reason": "Comparison stopped because the correlated lineage lookup could not use an index.",
+  "oracle_agreement_retained": true
+}

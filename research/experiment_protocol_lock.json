@@ -1,0 +1,14 @@
+{
+  "protocol_id": "OTMC-P2-v1.0",
+  "original_sealed_at_utc": "2026-11-09T14:38:07.558874+00:00",
+  "registration": "local SHA-256 registration; no external timestamp certification",
+  "publication_revision": "research/publication_migration.json",
+  "known_data_policy": "Source profiling observations were known before the design registration; this was an exploratory study",
+  "frozen_files": {
+    "docs/04_experiment_protocol.md": "0b94b8867f10861a7ae929427a1f49eb1023416ebdc2c355ebbb24e77f8c6774",
+    "research/experiment_protocol.json": "f88af9fa2b5db3ad55ce0afd8f48cef6bb8340ca71eae89690f993304cd46420",
+    "research/baseline_evidence.json": "8e44d9f6a1cdaf53581a18e11245bed248c3835df214fc66a936b5fc13885b18"
+  },
+  "experiments_executed": false,
+  "amendment_policy": "Keep this version; record a new version and disclosed prior results for design changes."
+}

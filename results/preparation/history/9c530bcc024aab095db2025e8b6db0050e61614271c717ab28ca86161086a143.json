@@ -1,0 +1,80 @@
+{
+  "stage": "Phase 4 preparation, no comparative outcomes",
+  "protocol_id": "OTMC-P2-v1.0",
+  "prepare_id": "6bebf58a0a2d2cff2575",
+  "created_at_utc": "2026-11-09T16:02:33.322027+00:00",
+  "source_guards": {
+    "archive_sha256": "5e0a3d72fe8562fe0ab995f70fb58b74359e8ec4bbccd1521e2b137da0558f9a",
+    "protocol_sha256": "0c1b3bbdcf34f56c787a8dbf6b70bbb547b0c8478d767822389f8a666f47b077",
+    "model_sha256": "40ba827e0f1e37da5a24099852e353e8fe8532f0d80fcba3fdacb50650ff908f",
+    "profile_sha256": "f06e5fb239fdfa0b576ba5d847bd52e86d5f104783c91eaa2bc10fa410196dc1"
+  },
+  "code_hashes": {
+    "src/otmc_experiments/__init__.py": "2cfa43fe94531c71b47250811dbf2092efb7e5e6798ef038f54dcbd8e98ff4a6",
+    "src/otmc_experiments/consumers.py": "63086ecd45adf8cd9bf1841f3399267d58b26af3b5f52543ed71254f3aca0546",
+    "src/otmc_experiments/evaluation.py": "22292431604a45d678b5ca42d7f5f93c9038115c6c29de34f3b86739558ea0b4",
+    "src/otmc_experiments/fixtures.py": "8a2d9c2c242a19c11bb014e7fe74e088864d1a23344939cc6787ace2a4242dc3",
+    "src/otmc_experiments/io.py": "a90c4cee26923b9587796a63a9d350c3aebdcef544d8ffcf3d57026cd9325b5d",
+    "src/otmc_experiments/oracles.py": "d4dd83a05276a0de8c661ee7cbdea0a2be76e6d2700f815bfe1d916d92b879fc",
+    "src/otmc_experiments/preparation.py": "aca6c987b619bb03188b379a9bf8df5da6cf19d7bb904364beac7a53e6756ff0",
+    "src/otmc_experiments/runtime.py": "285a4a6bb87d8060e330d34b89701a935898121c74108d2417eacfb6a211ace8",
+    "src/otmc/__init__.py": "8d16f62f834479f84b5d5f311735c4c2acf99995eca257f50237a37074d46cfd",
+    "src/otmc/contract.py": "214de42a49170d7db121935724733c9036c5ecb52ed8c29d2b885b8a5f2cd37a",
+    "src/otmc/model.py": "9508c58fcf819c4507be30a9b554cff87a33e224cb74f41afff248f7999bcbcf",
+    "src/otmc/validation.py": "f5ac3ad77e10ff920f334768ca320e840140b753d6af7cdad2dc1e4313512f3a",
+    "sql/experiments/a_direct.sql": "f46aa27df8e6ac7fe97eb09d5362fca72719ee86db280b0ad307fb3530e9860b",
+    "sql/experiments/a_exists.sql": "e9d01d2bfcd6aa8e160bbecb8f50e4fd8388e419eb8d2f6d318b8d27db6d9baa",
+    "sql/experiments/b.sql": "5221f8d33387a500647b05100697531ede4ad3d7fa58f7fb0c2aa74c48dd877d",
+    "sql/experiments/j01.sql": "88a7ad50f12439d9b68819c97141849c1a2a5d8038f59d759932862982714a8e",
+    "sql/experiments/j01_setup.sql": "fcfdd04fc3799e86bfbd0873eaccb2dbce8da9fbc3fc4ca7eb6bbfb993c51c04",
+    "sql/experiments/oracle_o2.sql": "b194b57fc844a247d4b68e6d4e0f97154d4cdc5b173ac7f2bacd2c9e77dede1c",
+    "sql/validate_model.sql": "7b98820c292e0905ab4f41fb9723a200c9f0ea2c3d2c6ca896765870d6d96a9e",
+    "contracts/common-v1.0.0.json": "6e4ea5e677b3ab825dcef926b1d7032ede7ba22086fd105e186a7d4ca2f536f0",
+    "contracts/experiment-input-v1.0.0.json": "f340d983c39bee4ed66c4f85dde52bf1849026a9636295b97b13a43b955fb250",
+    "scripts/prepare_experiments.py": "c1bc152d928d92cc9dcc7a5c056382f55faf2f9e27847129259606446aa192d6",
+    "scripts/run_experiments.py": "ac8e2a78beb1b2967d882a8998be9a360e683fe6a714fbab8f1cd107d256affd"
+  },
+  "files": {
+    "overlay": {
+      "path": "results/private/preparation/6bebf58a0a2d2cff2575/M01_overlay.json",
+      "sha256": "2b59274524f6d7ce3fd86f754341a0df36cc785ff9bd9da3d78e9415335dd8b0"
+    },
+    "sample_selection": {
+      "path": "results/private/preparation/6bebf58a0a2d2cff2575/sample_selection.json",
+      "sha256": "11afbc9851d9018fcd3a4f8a1a3e00b7b56a0f0722f1ba60e05d36c61e5a6a3f"
+    },
+    "sample_traces": {
+      "path": "results/private/preparation/6bebf58a0a2d2cff2575/sample_traces.json",
+      "sha256": "235f02381b9d2f225e97cc334c7e243f92b1d7498a9bea4dc88c4255834d5745"
+    },
+    "changed_causal_csv": {
+      "path": "data/work/experiment-input/6bebf58a0a2d2cff2575/causal_data.csv",
+      "sha256": "880450634c3b7c254ef1f8e9031751eff596ce086474739a1f1128da0a680bc4",
+      "row_count": 36786524,
+      "changed_rows": 256,
+      "bytes": 695858427,
+      "only_changed_fields": [
+        "display",
+        "mailer"
+      ]
+    }
+  },
+  "M01": {
+    "valid": true,
+    "pairs": 128,
+    "eligible_positive_keys": 236437,
+    "eligible_zero_keys": 246268
+  },
+  "sample_candidate_counts": {
+    "causal_matches_gt_1": 858,
+    "causal_matches_eq_1": 562916,
+    "causal_matches_eq_0": 2031958,
+    "quantity_eq_0": 14466,
+    "raw_retail_disc_gt_0": 36,
+    "any_money_noncent": 56
+  },
+  "selected_unique_samples": 16,
+  "sample_trace_digest": "85747cd75e58630cd4f4b725dcd9da8821b0fe03ef570dc6f69e0f8eab1a4577",
+  "manual_review": "pending_phase5",
+  "comparisons_executed": false
+}

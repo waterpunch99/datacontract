@@ -1,0 +1,17 @@
+{
+  "evidence": "OBS; descriptive source profiling only",
+  "version_sha256": "5e0a3d72fe8562fe0ab995f70fb58b74359e8ec4bbccd1521e2b137da0558f9a",
+  "source_rows": 2595732,
+  "source_retailer_cents": 805746308,
+  "causal_join_extra_rows": 858,
+  "causal_join_extra_cents": 147814,
+  "causal_join_relative_amount_error": "0.00018344980117488791521710577915549071308931148090349",
+  "sources": [
+    "transaction_overview.csv",
+    "join_causal_exact_keys.csv",
+    "join_causal_weight_check.csv",
+    "verification.json"
+  ],
+  "formula": "extra = full LEFT JOIN aggregate - unjoined source aggregate",
+  "week_alignment_source": "observed_day_week_pairs.csv; (DAY-1+offset)//7+1"
+}

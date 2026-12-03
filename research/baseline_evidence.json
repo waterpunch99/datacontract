@@ -1,0 +1,224 @@
+{
+  "evidence": "OBS",
+  "meaning": "Known Phase 1 evidence, not Phase 2 or A/B/C results",
+  "source_manifest": {
+    "archive": "dunnhumby_The-Complete-Journey.zip",
+    "sha256": "5e0a3d72fe8562fe0ab995f70fb58b74359e8ec4bbccd1521e2b137da0558f9a",
+    "bytes": 134716463,
+    "crc_test": "all members passed",
+    "members": [
+      {
+        "path": "dunnhumby_The-Complete-Journey/dunnhumby - The Complete Journey User Guide.pdf",
+        "basename": "dunnhumby - The Complete Journey User Guide.pdf",
+        "bytes": 970346,
+        "zip_timestamp": [
+          2023,
+          8,
+          4,
+          15,
+          16,
+          56
+        ],
+        "crc32": "0b826ea5",
+        "sha256": "5a8f89ac4fce70dc69d083f03dadf33e9c5ba3c995de7bf2830b18dcef3ac61f"
+      },
+      {
+        "path": "dunnhumby_The-Complete-Journey/dunnhumby_The-Complete-Journey CSV/campaign_desc.csv",
+        "basename": "campaign_desc.csv",
+        "bytes": 540,
+        "zip_timestamp": [
+          2023,
+          5,
+          24,
+          11,
+          9,
+          42
+        ],
+        "crc32": "dd66b8b0",
+        "sha256": "632535c6bcdd97b5681e84c2c0652ddc4eaca8a0f899a3bb37dae8dbdc089684"
+      },
+      {
+        "path": "dunnhumby_The-Complete-Journey/dunnhumby_The-Complete-Journey CSV/campaign_table.csv",
+        "basename": "campaign_table.csv",
+        "bytes": 95874,
+        "zip_timestamp": [
+          2023,
+          5,
+          24,
+          11,
+          9,
+          42
+        ],
+        "crc32": "a169bd8f",
+        "sha256": "a716f88953c9ddf8847e191d862e8d022afd19cf7419f52cbe6dde950a121f21"
+      },
+      {
+        "path": "dunnhumby_The-Complete-Journey/dunnhumby_The-Complete-Journey CSV/causal_data.csv",
+        "basename": "causal_data.csv",
+        "bytes": 695858427,
+        "zip_timestamp": [
+          2023,
+          5,
+          24,
+          11,
+          9,
+          42
+        ],
+        "crc32": "7349b2e9",
+        "sha256": "60ed7021fefc209c0caf36fcf95d1e93693775acfdac01fc9ee38273da88937a"
+      },
+      {
+        "path": "dunnhumby_The-Complete-Journey/dunnhumby_The-Complete-Journey CSV/coupon.csv",
+        "basename": "coupon.csv",
+        "bytes": 2822804,
+        "zip_timestamp": [
+          2023,
+          5,
+          24,
+          11,
+          9,
+          38
+        ],
+        "crc32": "70af5649",
+        "sha256": "718f4d466df8a54bbff45f340e0b601049721b0715503394a601bac3093c727d"
+      },
+      {
+        "path": "dunnhumby_The-Complete-Journey/dunnhumby_The-Complete-Journey CSV/coupon_redempt.csv",
+        "basename": "coupon_redempt.csv",
+        "bytes": 54108,
+        "zip_timestamp": [
+          2023,
+          5,
+          24,
+          11,
+          9,
+          38
+        ],
+        "crc32": "04d36e8f",
+        "sha256": "70a98f3bfb28be0dd850f19c8d806d2a23e44014546651367b21538db6fba1f8"
+      },
+      {
+        "path": "dunnhumby_The-Complete-Journey/dunnhumby_The-Complete-Journey CSV/hh_demographic.csv",
+        "basename": "hh_demographic.csv",
+        "bytes": 43233,
+        "zip_timestamp": [
+          2023,
+          5,
+          28,
+          12,
+          25,
+          30
+        ],
+        "crc32": "a893de99",
+        "sha256": "3764c70d5e38b5da1206ab6d60788236d2b2e31ae3168f6382ed5880a0101123"
+      },
+      {
+        "path": "dunnhumby_The-Complete-Journey/dunnhumby_The-Complete-Journey CSV/product.csv",
+        "basename": "product.csv",
+        "bytes": 6429896,
+        "zip_timestamp": [
+          2023,
+          5,
+          24,
+          11,
+          9,
+          42
+        ],
+        "crc32": "2da7c543",
+        "sha256": "7ecbcec41e0f1e5a51b43a359965cc50dc5586a2b900a378b64032750fedc949"
+      },
+      {
+        "path": "dunnhumby_The-Complete-Journey/dunnhumby_The-Complete-Journey CSV/transaction_data.csv",
+        "basename": "transaction_data.csv",
+        "bytes": 141742346,
+        "zip_timestamp": [
+          2023,
+          5,
+          24,
+          11,
+          9,
+          38
+        ],
+        "crc32": "56b1ba0d",
+        "sha256": "3a685c0729cef664d634486189f774518b84f53cde7cbf701a5963238692b476"
+      }
+    ]
+  },
+  "table_rows": {
+    "campaign_desc": 30,
+    "campaign_table": 7208,
+    "coupon": 124548,
+    "coupon_redempt": 2318,
+    "hh_demographic": 801,
+    "product": 92353,
+    "transaction_data": 2595732,
+    "causal_data": 36786524
+  },
+  "observations": {
+    "transaction_overview": {
+      "rows": 2595732,
+      "baskets": 276484,
+      "households": 2500,
+      "products": 92339,
+      "stores": 582,
+      "min_day": 1,
+      "max_day": 711,
+      "min_week": 1,
+      "max_week": 102,
+      "retailer_cents": 805746308,
+      "manufacturer_coupon_cents": -4261154,
+      "loyalty_discount_cents": -139833484,
+      "coupon_match_cents": -757581,
+      "customer_burden_candidate_cents": 801485154,
+      "zero_quantity_rows": 14466,
+      "negative_quantity_rows": 0,
+      "negative_sales_rows": 0,
+      "zero_sales_rows": 18879,
+      "negative_burden_candidate_rows": 5819,
+      "invalid_hhmm_rows": 0
+    },
+    "join_causal_exact_keys": {
+      "joined_rows": 2596590,
+      "source_rows": 2595732,
+      "unmatched_rows": 2031958,
+      "joined_retailer_cents": 805894122
+    },
+    "join_causal_weight_check": {
+      "source_rows": 2595732,
+      "expected_left_join_rows": 2596590,
+      "expected_joined_retailer_cents": 805894122,
+      "unmatched_rows": 2031958,
+      "fanout_source_rows": 858,
+      "max_matches": 2
+    },
+    "causal_conflicting_attributes": {
+      "duplicate_keys": 15245,
+      "differing_display": 15208,
+      "differing_mailer": 105,
+      "both_differ": 68,
+      "min_week": 10,
+      "max_week": 101
+    },
+    "redemption_join_ambiguity": {
+      "redemptions": 2318,
+      "no_candidate": 315,
+      "single_candidate": 1225,
+      "multiple_candidates": 778,
+      "max_candidate_lines": 26
+    }
+  },
+  "phase1_verification_checks": 61,
+  "original_evidence_hashes": {
+    "results/profile/transaction_overview.csv": "835fbb1f55491c6314b95a5c2bbe5f472e7376ec44e1a63188c69f48b4531f3c",
+    "results/profile/join_causal_exact_keys.csv": "b07aa3b251b3c9d5dc8495321ea8901b263ec69181aadcccad1ac0f4c58afe8b",
+    "results/profile/join_causal_weight_check.csv": "94011756771502c1deb4e0c017e670808c060c9a0614b6d858848bed72a8cd40",
+    "results/profile/causal_conflicting_attributes.csv": "d43cd93d3dfdeddb337a5622af74552e4cb0a98a270bd0a78b391a21f0e67995",
+    "results/profile/redemption_join_ambiguity.csv": "3116b129c906504734a18d45d0cdd189856d4da0be5d1d3bf1922bfe97352b4a",
+    "results/profile/table_profile.json": "1c0a36046a94b7a92324890cd4790764bdcca1d71f692ee7eee7d5d379c317a1",
+    "results/profile/source_manifest.json": "14cbc91ab59ec43c427d0712172f05acaec8f0d44ad3eeaae473cd722f31ff1e",
+    "results/profile/verification.json": "5306c3deb7ae0abe5affa77e938f67a1c2f1668c66aeae8ab0e4bb18ae37a61d",
+    "results/profile/executed_queries.sql": "2b671663851de61f0a06b7f601cdbab78a158f62aa05b805569e02f4f2301244",
+    "results/profile/query_log.json": "411f2936577d7d189fca8a97a644531caf442a628f6a5fb21f43aea5d4460c91"
+  },
+  "hash_policy": "Archival hashes; regenerated timings/logs may differ. Input pins and copied observations must agree."
+}
